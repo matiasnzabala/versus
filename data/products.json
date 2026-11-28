@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T18:41:28.317Z",
+  "updatedAt": "2026-11-28T17:19:17.648Z",
   "categories": [
     {
       "id": "mesas-de-luz",
@@ -607,22 +607,6 @@
     },
     {
       "store": "Chula Muebles",
-      "name": "Mesa de Luz Rain",
-      "price": 112375,
-      "prices": {
-        "efectivo": 89900,
-        "transferencia": 112375
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-26-123101-11c5ce9ab7c03a7d4c17641710700278-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://chulamuebles.com/productos/mesa-de-luz-rain/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-22T16:51:50.682Z"
-    },
-    {
-      "store": "Chula Muebles",
       "name": "Mesa de luz Baby Varillada",
       "price": 99875,
       "prices": {
@@ -634,6 +618,22 @@
       "inStock": true,
       "variantLabel": null,
       "url": "https://chulamuebles.com/productos/mesa-de-luz-baby-varillada/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-11-22T16:51:50.682Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de Luz Rain",
+      "price": 112375,
+      "prices": {
+        "efectivo": 89900,
+        "transferencia": 112375
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-26-123101-11c5ce9ab7c03a7d4c17641710700278-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-rain/",
       "category": "mesas-de-luz",
       "firstSeenAt": "2026-11-22T16:51:50.682Z"
     },
@@ -751,22 +751,6 @@
     },
     {
       "store": "Chula Muebles",
-      "name": "Mesa de luz XXL",
-      "price": 236250,
-      "prices": {
-        "efectivo": 189000,
-        "transferencia": 236250
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-27-140755-c0f7fb5ec4e8d8575217642632784406-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://chulamuebles.com/productos/mesa-de-luz-xxl/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-22T16:51:50.682Z"
-    },
-    {
-      "store": "Chula Muebles",
       "name": "Mesa de Luz Varillada",
       "price": 198750,
       "prices": {
@@ -778,6 +762,22 @@
       "inStock": true,
       "variantLabel": null,
       "url": "https://chulamuebles.com/productos/mesa-de-luz-varillada/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-11-22T16:51:50.682Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de luz XXL",
+      "price": 236250,
+      "prices": {
+        "efectivo": 189000,
+        "transferencia": 236250
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-27-140755-c0f7fb5ec4e8d8575217642632784406-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-xxl/",
       "category": "mesas-de-luz",
       "firstSeenAt": "2026-11-22T16:51:50.682Z"
     },
@@ -1271,13 +1271,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-de-alamo-70x25x45cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-26T13:36:21.367Z",
-      "priceChange": {
-        "previous": 114990,
-        "current": 120990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-26T13:36:21.367Z"
     },
     {
       "store": "Buen Puerto",
@@ -1294,13 +1288,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-de-alamo-oval/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 109990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -1334,13 +1322,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-monza-120cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 224990,
-        "current": 229990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -1357,13 +1339,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-pie-de-cama-100cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-26T13:36:21.367Z",
-      "priceChange": {
-        "previous": 144990,
-        "current": 159990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-26T13:36:21.367Z"
     },
     {
       "store": "Buen Puerto",
@@ -1397,13 +1373,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca-100cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-25T14:26:06.891Z",
-      "priceChange": {
-        "previous": 199990,
-        "current": 209990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-25T14:26:06.891Z"
     },
     {
       "store": "Buen Puerto",
@@ -1420,13 +1390,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca-120cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-25T14:26:06.891Z",
-      "priceChange": {
-        "previous": 224990,
-        "current": 299990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-25T14:26:06.891Z"
     },
     {
       "store": "Buen Puerto",
@@ -1443,13 +1407,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-22T16:51:50.682Z",
-      "priceChange": {
-        "previous": 169990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-22T16:51:50.682Z"
     },
     {
       "store": "Buen Puerto",
@@ -1500,13 +1458,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/comoda-libre-160cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-21T16:34:33.261Z",
-      "priceChange": {
-        "previous": 409990,
-        "current": 439990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-21T16:34:33.261Z"
     },
     {
       "store": "Buen Puerto",
@@ -1540,13 +1492,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escalera-kala/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 109990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -1563,13 +1509,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escalera-perugia/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 89990,
-        "current": 99990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -1586,13 +1526,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escritorio-ravena-100-cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-13T16:55:23.223Z",
-      "priceChange": {
-        "previous": 189990,
-        "current": 199990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-13T16:55:23.223Z"
     },
     {
       "store": "Buen Puerto",
@@ -1609,13 +1543,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escritorio-ravena-120cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-13T16:55:23.223Z",
-      "priceChange": {
-        "previous": 199990,
-        "current": 209990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-13T16:55:23.223Z"
     },
     {
       "store": "Buen Puerto",
@@ -1632,13 +1560,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/esquinero/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-15T16:03:31.382Z",
-      "priceChange": {
-        "previous": 119990,
-        "current": 129990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-15T16:03:31.382Z"
     },
     {
       "store": "Buen Puerto",
@@ -1740,13 +1662,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/juego-de-mesas-ratonas-redondas/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-21T16:34:33.261Z",
-      "priceChange": {
-        "previous": 189990,
-        "current": 199990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-21T16:34:33.261Z"
     },
     {
       "store": "Buen Puerto",
@@ -1763,13 +1679,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 69990,
-        "current": 74990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -1786,13 +1696,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime-redonda/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 124990,
-        "current": 129990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -1877,13 +1781,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-napoles/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-20T17:32:21.878Z",
-      "priceChange": {
-        "previous": 139990,
-        "current": 144990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-20T17:32:21.878Z"
     },
     {
       "store": "Buen Puerto",
@@ -1900,13 +1798,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-siena/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-01T15:43:51.791Z",
-      "priceChange": {
-        "previous": 109990,
-        "current": 114990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-01T15:43:51.791Z"
     },
     {
       "store": "Buen Puerto",
@@ -1923,13 +1815,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-turin/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-15T16:03:31.382Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 109990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-15T16:03:31.382Z"
     },
     {
       "store": "Buen Puerto",
@@ -1946,13 +1832,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-ambar/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-25T18:57:14.046Z",
-      "priceChange": {
-        "previous": 199990,
-        "current": 219990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-25T18:57:14.046Z"
     },
     {
       "store": "Buen Puerto",
@@ -1969,13 +1849,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-camila-100cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 174990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -1992,13 +1866,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-con-revistero-100-cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-10-05T17:47:25.083Z",
-      "priceChange": {
-        "previous": 174990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-05T17:47:25.083Z"
     },
     {
       "store": "Buen Puerto",
@@ -2032,13 +1900,7 @@
       "variantLabel": "100 CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-ovalada-lecce-100-cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 215990,
-        "current": 224990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": "100 CM"
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -2055,13 +1917,7 @@
       "variantLabel": "120 CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-ovalada-lecce-120-cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 229990,
-        "current": 244990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": "120 CM"
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -2078,13 +1934,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mini-repisa-35x35x8cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 29990,
-        "current": 32990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -2101,13 +1951,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/modular-bp/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-10-12T18:31:17.142Z",
-      "priceChange": {
-        "previous": 169990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-12T18:31:17.142Z"
     },
     {
       "store": "Buen Puerto",
@@ -2124,13 +1968,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mueble-organizador-escobero-180cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-10-12T18:31:17.142Z",
-      "priceChange": {
-        "previous": 349990,
-        "current": 379990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-12T18:31:17.142Z"
     },
     {
       "store": "Buen Puerto",
@@ -2147,13 +1985,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-amalia-40x15cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-10-15T13:53:18.321Z",
-      "priceChange": {
-        "previous": 19990,
-        "current": 24990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-15T13:53:18.321Z"
     },
     {
       "store": "Buen Puerto",
@@ -2170,13 +2002,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-asti/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-02T19:05:20.818Z",
-      "priceChange": {
-        "previous": 54990,
-        "current": 59990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-02T19:05:20.818Z"
     },
     {
       "store": "Buen Puerto",
@@ -2227,13 +2053,7 @@
       "variantLabel": "50X8CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-23T20:49:40.902Z",
-      "priceChange": {
-        "previous": 23990,
-        "current": 24990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": "50X8CM"
-      }
+      "firstSeenAt": "2026-11-23T20:49:40.902Z"
     },
     {
       "store": "Buen Puerto",
@@ -2643,6 +2463,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Tocador Recibidor Lavivi",
+      "price": 99990,
+      "prices": {
+        "efectivo": 79992,
+        "transferencia": 94991,
+        "tarjeta": 99990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001268220-5a490042e59ddf73db17774810710784-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/tocador-recibidor-lavivi-ylt16/",
+      "category": "escritorios",
+      "firstSeenAt": "2026-11-28T17:19:17.648Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Escritorio Minimal",
       "price": 184990,
       "prices": {
@@ -2943,6 +2780,23 @@
       "url": "https://www.raiznegra.com/products/escritorio-milo-paraiso",
       "category": "escritorios",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Mesita Auxiliar Tini 33x54",
+      "price": 55990,
+      "prices": {
+        "efectivo": 44792,
+        "transferencia": 53191,
+        "tarjeta": 55990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001582412-793051600a4eb16d2717958144029093-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/mesita-aurxiliar-tini-33x54-1g43e/",
+      "category": "mesas-ratonas",
+      "firstSeenAt": "2026-11-28T17:19:17.648Z"
     },
     {
       "store": "Magnolias Deco",
@@ -4763,13 +4617,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-de-alamo-70x25x45cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-26T13:36:21.367Z",
-      "priceChange": {
-        "previous": 114990,
-        "current": 120990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-26T13:36:21.367Z"
     },
     {
       "store": "Buen Puerto",
@@ -4786,13 +4634,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-de-alamo-oval/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 109990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -4826,13 +4668,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-monza-120cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 224990,
-        "current": 229990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -4849,13 +4685,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-pie-de-cama-100cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-26T13:36:21.367Z",
-      "priceChange": {
-        "previous": 144990,
-        "current": 159990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-26T13:36:21.367Z"
     },
     {
       "store": "Buen Puerto",
@@ -4889,13 +4719,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca-100cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-25T14:26:06.891Z",
-      "priceChange": {
-        "previous": 199990,
-        "current": 209990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-25T14:26:06.891Z"
     },
     {
       "store": "Buen Puerto",
@@ -4912,13 +4736,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca-120cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-25T14:26:06.891Z",
-      "priceChange": {
-        "previous": 224990,
-        "current": 299990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-25T14:26:06.891Z"
     },
     {
       "store": "Buen Puerto",
@@ -4935,13 +4753,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca/",
       "category": "percheros",
-      "firstSeenAt": "2026-11-22T16:51:50.682Z",
-      "priceChange": {
-        "previous": 169990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-22T16:51:50.682Z"
     },
     {
       "store": "Buen Puerto",
@@ -4992,13 +4804,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/comoda-libre-160cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-11-21T16:34:33.261Z",
-      "priceChange": {
-        "previous": 409990,
-        "current": 439990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-21T16:34:33.261Z"
     },
     {
       "store": "Buen Puerto",
@@ -5032,13 +4838,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escalera-kala/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 109990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -5055,13 +4855,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escalera-perugia/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 89990,
-        "current": 99990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -5078,13 +4872,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escritorio-ravena-100-cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-11-13T16:55:23.223Z",
-      "priceChange": {
-        "previous": 189990,
-        "current": 199990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-13T16:55:23.223Z"
     },
     {
       "store": "Buen Puerto",
@@ -5101,13 +4889,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escritorio-ravena-120cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-11-13T16:55:23.223Z",
-      "priceChange": {
-        "previous": 199990,
-        "current": 209990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-13T16:55:23.223Z"
     },
     {
       "store": "Buen Puerto",
@@ -5124,13 +4906,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/esquinero/",
       "category": "percheros",
-      "firstSeenAt": "2026-11-15T16:03:31.382Z",
-      "priceChange": {
-        "previous": 119990,
-        "current": 129990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-15T16:03:31.382Z"
     },
     {
       "store": "Buen Puerto",
@@ -5232,13 +5008,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/juego-de-mesas-ratonas-redondas/",
       "category": "percheros",
-      "firstSeenAt": "2026-11-21T16:34:33.261Z",
-      "priceChange": {
-        "previous": 189990,
-        "current": 199990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-21T16:34:33.261Z"
     },
     {
       "store": "Buen Puerto",
@@ -5255,13 +5025,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 69990,
-        "current": 74990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -5278,13 +5042,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime-redonda/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 124990,
-        "current": 129990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -5369,13 +5127,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-napoles/",
       "category": "percheros",
-      "firstSeenAt": "2026-11-20T17:32:21.878Z",
-      "priceChange": {
-        "previous": 139990,
-        "current": 144990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-20T17:32:21.878Z"
     },
     {
       "store": "Buen Puerto",
@@ -5392,13 +5144,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-siena/",
       "category": "percheros",
-      "firstSeenAt": "2026-11-01T15:43:51.791Z",
-      "priceChange": {
-        "previous": 109990,
-        "current": 114990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-01T15:43:51.791Z"
     },
     {
       "store": "Buen Puerto",
@@ -5415,13 +5161,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-turin/",
       "category": "percheros",
-      "firstSeenAt": "2026-11-15T16:03:31.382Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 109990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-15T16:03:31.382Z"
     },
     {
       "store": "Buen Puerto",
@@ -5438,13 +5178,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-ambar/",
       "category": "percheros",
-      "firstSeenAt": "2026-11-25T18:57:14.046Z",
-      "priceChange": {
-        "previous": 199990,
-        "current": 219990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-25T18:57:14.046Z"
     },
     {
       "store": "Buen Puerto",
@@ -5461,13 +5195,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-camila-100cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 174990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -5484,13 +5212,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-con-revistero-100-cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-10-05T17:47:25.083Z",
-      "priceChange": {
-        "previous": 174990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-05T17:47:25.083Z"
     },
     {
       "store": "Buen Puerto",
@@ -5524,13 +5246,7 @@
       "variantLabel": "100 CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-ovalada-lecce-100-cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 215990,
-        "current": 224990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": "100 CM"
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -5547,13 +5263,7 @@
       "variantLabel": "120 CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-ovalada-lecce-120-cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 229990,
-        "current": 244990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": "120 CM"
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -5570,13 +5280,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mini-repisa-35x35x8cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 29990,
-        "current": 32990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -5593,13 +5297,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/modular-bp/",
       "category": "percheros",
-      "firstSeenAt": "2026-10-12T18:31:17.142Z",
-      "priceChange": {
-        "previous": 169990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-12T18:31:17.142Z"
     },
     {
       "store": "Buen Puerto",
@@ -5616,13 +5314,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mueble-organizador-escobero-180cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-10-12T18:31:17.142Z",
-      "priceChange": {
-        "previous": 349990,
-        "current": 379990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-12T18:31:17.142Z"
     },
     {
       "store": "Buen Puerto",
@@ -5639,13 +5331,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-amalia-40x15cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-10-15T13:53:18.321Z",
-      "priceChange": {
-        "previous": 19990,
-        "current": 24990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-15T13:53:18.321Z"
     },
     {
       "store": "Buen Puerto",
@@ -5662,13 +5348,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-asti/",
       "category": "percheros",
-      "firstSeenAt": "2026-11-02T19:05:20.818Z",
-      "priceChange": {
-        "previous": 54990,
-        "current": 59990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-02T19:05:20.818Z"
     },
     {
       "store": "Buen Puerto",
@@ -5719,13 +5399,7 @@
       "variantLabel": "50X8CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
       "category": "percheros",
-      "firstSeenAt": "2026-11-23T20:49:40.902Z",
-      "priceChange": {
-        "previous": 23990,
-        "current": 24990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": "50X8CM"
-      }
+      "firstSeenAt": "2026-11-23T20:49:40.902Z"
     },
     {
       "store": "Buen Puerto",
@@ -5743,23 +5417,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-100cm/",
       "category": "percheros",
       "firstSeenAt": "2026-11-27T18:41:28.317Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack Multifuncion Samara",
-      "price": 379990,
-      "prices": {
-        "efectivo": 303992,
-        "transferencia": 360991,
-        "tarjeta": 379990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/consola-de-roble-con-decoracian-natural-1-cb7be871acb517722f17953621716011-640-0.webp",
-      "inStock": true,
-      "variantLabel": "1.60",
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-multifuncion-samara-2gibx/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-11-22T16:51:50.682Z"
     },
     {
       "store": "Magnolias Deco",
@@ -6185,6 +5842,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/mueble-bajo-multifuncion/",
       "category": "rack-tv",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack Multifuncion Samara",
+      "price": 379990,
+      "prices": {
+        "efectivo": 303992,
+        "transferencia": 360991,
+        "tarjeta": 379990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/consola-de-roble-con-decoracian-natural-1-cb7be871acb517722f17953621716011-640-0.webp",
+      "inStock": false,
+      "variantLabel": "1.60",
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-multifuncion-samara-2gibx/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-11-22T16:51:50.682Z"
     },
     {
       "store": "Magnolias Deco",
@@ -6818,7 +6492,7 @@
       },
       "currency": "ARS",
       "image": "https://d22fxaf9t8d39k.cloudfront.net/87f8b0ec182ee27b536062bdbb3ab5fc0a9707d700ac281ad2c2aa0247178ec374891.jpg",
-      "inStock": false,
+      "inStock": true,
       "variantLabel": null,
       "url": "https://manadaalmacen.empretienda.com.ar/rack-tv/rack-messi-puertas-corredizas",
       "category": "rack-tv",
@@ -6856,13 +6530,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-de-alamo-70x25x45cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-26T13:36:21.367Z",
-      "priceChange": {
-        "previous": 114990,
-        "current": 120990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-26T13:36:21.367Z"
     },
     {
       "store": "Buen Puerto",
@@ -6879,13 +6547,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-de-alamo-oval/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 109990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -6919,13 +6581,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-monza-120cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 224990,
-        "current": 229990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -6942,13 +6598,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-pie-de-cama-100cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-26T13:36:21.367Z",
-      "priceChange": {
-        "previous": 144990,
-        "current": 159990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-26T13:36:21.367Z"
     },
     {
       "store": "Buen Puerto",
@@ -6982,13 +6632,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca-100cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-25T14:26:06.891Z",
-      "priceChange": {
-        "previous": 199990,
-        "current": 209990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-25T14:26:06.891Z"
     },
     {
       "store": "Buen Puerto",
@@ -7005,13 +6649,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca-120cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-25T14:26:06.891Z",
-      "priceChange": {
-        "previous": 224990,
-        "current": 299990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-25T14:26:06.891Z"
     },
     {
       "store": "Buen Puerto",
@@ -7028,13 +6666,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-11-22T16:51:50.682Z",
-      "priceChange": {
-        "previous": 169990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-22T16:51:50.682Z"
     },
     {
       "store": "Buen Puerto",
@@ -7085,13 +6717,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/comoda-libre-160cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-11-21T16:34:33.261Z",
-      "priceChange": {
-        "previous": 409990,
-        "current": 439990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-21T16:34:33.261Z"
     },
     {
       "store": "Buen Puerto",
@@ -7125,13 +6751,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escalera-kala/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 109990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -7148,13 +6768,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escalera-perugia/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 89990,
-        "current": 99990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -7171,13 +6785,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escritorio-ravena-100-cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-11-13T16:55:23.223Z",
-      "priceChange": {
-        "previous": 189990,
-        "current": 199990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-13T16:55:23.223Z"
     },
     {
       "store": "Buen Puerto",
@@ -7194,13 +6802,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escritorio-ravena-120cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-11-13T16:55:23.223Z",
-      "priceChange": {
-        "previous": 199990,
-        "current": 209990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-13T16:55:23.223Z"
     },
     {
       "store": "Buen Puerto",
@@ -7217,13 +6819,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/esquinero/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-11-15T16:03:31.382Z",
-      "priceChange": {
-        "previous": 119990,
-        "current": 129990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-15T16:03:31.382Z"
     },
     {
       "store": "Buen Puerto",
@@ -7325,13 +6921,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/juego-de-mesas-ratonas-redondas/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-11-21T16:34:33.261Z",
-      "priceChange": {
-        "previous": 189990,
-        "current": 199990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-21T16:34:33.261Z"
     },
     {
       "store": "Buen Puerto",
@@ -7348,13 +6938,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 69990,
-        "current": 74990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -7371,13 +6955,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime-redonda/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 124990,
-        "current": 129990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -7462,13 +7040,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-napoles/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-11-20T17:32:21.878Z",
-      "priceChange": {
-        "previous": 139990,
-        "current": 144990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-20T17:32:21.878Z"
     },
     {
       "store": "Buen Puerto",
@@ -7485,13 +7057,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-siena/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-11-01T15:43:51.791Z",
-      "priceChange": {
-        "previous": 109990,
-        "current": 114990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-01T15:43:51.791Z"
     },
     {
       "store": "Buen Puerto",
@@ -7508,13 +7074,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-turin/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-11-15T16:03:31.382Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 109990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-15T16:03:31.382Z"
     },
     {
       "store": "Buen Puerto",
@@ -7531,13 +7091,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-ambar/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-11-25T18:57:14.046Z",
-      "priceChange": {
-        "previous": 199990,
-        "current": 219990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-25T18:57:14.046Z"
     },
     {
       "store": "Buen Puerto",
@@ -7554,13 +7108,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-camila-100cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 174990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -7577,13 +7125,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-con-revistero-100-cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-10-05T17:47:25.083Z",
-      "priceChange": {
-        "previous": 174990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-05T17:47:25.083Z"
     },
     {
       "store": "Buen Puerto",
@@ -7617,13 +7159,7 @@
       "variantLabel": "100 CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-ovalada-lecce-100-cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 215990,
-        "current": 224990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": "100 CM"
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -7640,13 +7176,7 @@
       "variantLabel": "120 CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-ovalada-lecce-120-cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 229990,
-        "current": 244990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": "120 CM"
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -7663,13 +7193,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mini-repisa-35x35x8cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 29990,
-        "current": 32990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -7686,13 +7210,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/modular-bp/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-10-12T18:31:17.142Z",
-      "priceChange": {
-        "previous": 169990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-12T18:31:17.142Z"
     },
     {
       "store": "Buen Puerto",
@@ -7709,13 +7227,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mueble-organizador-escobero-180cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-10-12T18:31:17.142Z",
-      "priceChange": {
-        "previous": 349990,
-        "current": 379990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-12T18:31:17.142Z"
     },
     {
       "store": "Buen Puerto",
@@ -7732,13 +7244,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-amalia-40x15cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-10-15T13:53:18.321Z",
-      "priceChange": {
-        "previous": 19990,
-        "current": 24990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-15T13:53:18.321Z"
     },
     {
       "store": "Buen Puerto",
@@ -7755,13 +7261,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-asti/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-11-02T19:05:20.818Z",
-      "priceChange": {
-        "previous": 54990,
-        "current": 59990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-02T19:05:20.818Z"
     },
     {
       "store": "Buen Puerto",
@@ -7812,13 +7312,7 @@
       "variantLabel": "50X8CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-11-23T20:49:40.902Z",
-      "priceChange": {
-        "previous": 23990,
-        "current": 24990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": "50X8CM"
-      }
+      "firstSeenAt": "2026-11-23T20:49:40.902Z"
     },
     {
       "store": "Buen Puerto",
@@ -8111,6 +7605,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Tocador Recibidor Lavivi",
+      "price": 99990,
+      "prices": {
+        "efectivo": 79992,
+        "transferencia": 94991,
+        "tarjeta": 99990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001268220-5a490042e59ddf73db17774810710784-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/tocador-recibidor-lavivi-ylt16/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-11-28T17:19:17.648Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Recibidor Merida fibras naturales",
       "price": 171990,
       "prices": {
@@ -8281,6 +7792,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Recibidor aurora",
+      "price": 252990,
+      "prices": {
+        "efectivo": 202392,
+        "transferencia": 240341,
+        "tarjeta": 252990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1000580985-66028da228e2627abc17260062182511-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-aurora/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Mesa de arrime serena",
       "price": 100990,
       "prices": {
@@ -8412,23 +7940,6 @@
       "inStock": false,
       "variantLabel": "80x30x90",
       "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-consola/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Recibidor aurora",
-      "price": 252990,
-      "prices": {
-        "efectivo": 202392,
-        "transferencia": 240341,
-        "tarjeta": 252990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1000580985-66028da228e2627abc17260062182511-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-aurora/",
       "category": "recibidores-consolas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -8911,13 +8422,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-de-alamo-70x25x45cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-26T13:36:21.367Z",
-      "priceChange": {
-        "previous": 114990,
-        "current": 120990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-26T13:36:21.367Z"
     },
     {
       "store": "Buen Puerto",
@@ -8934,13 +8439,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-de-alamo-oval/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 109990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -8974,13 +8473,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-monza-120cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 224990,
-        "current": 229990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -8997,13 +8490,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/banco-pie-de-cama-100cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-26T13:36:21.367Z",
-      "priceChange": {
-        "previous": 144990,
-        "current": 159990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-26T13:36:21.367Z"
     },
     {
       "store": "Buen Puerto",
@@ -9037,13 +8524,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca-100cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-25T14:26:06.891Z",
-      "priceChange": {
-        "previous": 199990,
-        "current": 209990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-25T14:26:06.891Z"
     },
     {
       "store": "Buen Puerto",
@@ -9060,13 +8541,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca-120cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-25T14:26:06.891Z",
-      "priceChange": {
-        "previous": 224990,
-        "current": 299990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-25T14:26:06.891Z"
     },
     {
       "store": "Buen Puerto",
@@ -9083,13 +8558,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-22T16:51:50.682Z",
-      "priceChange": {
-        "previous": 169990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-22T16:51:50.682Z"
     },
     {
       "store": "Buen Puerto",
@@ -9140,13 +8609,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/comoda-libre-160cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-21T16:34:33.261Z",
-      "priceChange": {
-        "previous": 409990,
-        "current": 439990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-21T16:34:33.261Z"
     },
     {
       "store": "Buen Puerto",
@@ -9180,13 +8643,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escalera-kala/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 109990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -9203,13 +8660,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escalera-perugia/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 89990,
-        "current": 99990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -9226,13 +8677,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escritorio-ravena-100-cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-13T16:55:23.223Z",
-      "priceChange": {
-        "previous": 189990,
-        "current": 199990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-13T16:55:23.223Z"
     },
     {
       "store": "Buen Puerto",
@@ -9249,13 +8694,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/escritorio-ravena-120cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-13T16:55:23.223Z",
-      "priceChange": {
-        "previous": 199990,
-        "current": 209990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-13T16:55:23.223Z"
     },
     {
       "store": "Buen Puerto",
@@ -9272,13 +8711,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/esquinero/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-15T16:03:31.382Z",
-      "priceChange": {
-        "previous": 119990,
-        "current": 129990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-15T16:03:31.382Z"
     },
     {
       "store": "Buen Puerto",
@@ -9380,13 +8813,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/juego-de-mesas-ratonas-redondas/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-21T16:34:33.261Z",
-      "priceChange": {
-        "previous": 189990,
-        "current": 199990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-21T16:34:33.261Z"
     },
     {
       "store": "Buen Puerto",
@@ -9403,13 +8830,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 69990,
-        "current": 74990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -9426,13 +8847,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime-redonda/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 124990,
-        "current": 129990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -9517,13 +8932,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-napoles/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-20T17:32:21.878Z",
-      "priceChange": {
-        "previous": 139990,
-        "current": 144990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-20T17:32:21.878Z"
     },
     {
       "store": "Buen Puerto",
@@ -9540,13 +8949,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-siena/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-01T15:43:51.791Z",
-      "priceChange": {
-        "previous": 109990,
-        "current": 114990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-01T15:43:51.791Z"
     },
     {
       "store": "Buen Puerto",
@@ -9563,13 +8966,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-turin/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-15T16:03:31.382Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 109990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-15T16:03:31.382Z"
     },
     {
       "store": "Buen Puerto",
@@ -9586,13 +8983,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-ambar/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-25T18:57:14.046Z",
-      "priceChange": {
-        "previous": 199990,
-        "current": 219990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-25T18:57:14.046Z"
     },
     {
       "store": "Buen Puerto",
@@ -9609,13 +9000,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-camila-100cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 174990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -9632,13 +9017,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-con-revistero-100-cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-10-05T17:47:25.083Z",
-      "priceChange": {
-        "previous": 174990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-05T17:47:25.083Z"
     },
     {
       "store": "Buen Puerto",
@@ -9672,13 +9051,7 @@
       "variantLabel": "100 CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-ovalada-lecce-100-cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 215990,
-        "current": 224990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": "100 CM"
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -9695,13 +9068,7 @@
       "variantLabel": "120 CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-ovalada-lecce-120-cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z",
-      "priceChange": {
-        "previous": 229990,
-        "current": 244990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": "120 CM"
-      }
+      "firstSeenAt": "2026-09-11T11:34:59.908Z"
     },
     {
       "store": "Buen Puerto",
@@ -9718,13 +9085,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mini-repisa-35x35x8cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-14T22:01:04.761Z",
-      "priceChange": {
-        "previous": 29990,
-        "current": 32990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-14T22:01:04.761Z"
     },
     {
       "store": "Buen Puerto",
@@ -9741,13 +9102,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/modular-bp/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-10-12T18:31:17.142Z",
-      "priceChange": {
-        "previous": 169990,
-        "current": 179990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-12T18:31:17.142Z"
     },
     {
       "store": "Buen Puerto",
@@ -9764,13 +9119,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mueble-organizador-escobero-180cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-10-12T18:31:17.142Z",
-      "priceChange": {
-        "previous": 349990,
-        "current": 379990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-12T18:31:17.142Z"
     },
     {
       "store": "Buen Puerto",
@@ -9787,13 +9136,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-amalia-40x15cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-10-15T13:53:18.321Z",
-      "priceChange": {
-        "previous": 19990,
-        "current": 24990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-15T13:53:18.321Z"
     },
     {
       "store": "Buen Puerto",
@@ -9810,13 +9153,7 @@
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-asti/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-02T19:05:20.818Z",
-      "priceChange": {
-        "previous": 54990,
-        "current": 59990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-02T19:05:20.818Z"
     },
     {
       "store": "Buen Puerto",
@@ -9867,13 +9204,7 @@
       "variantLabel": "50X8CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-23T20:49:40.902Z",
-      "priceChange": {
-        "previous": 23990,
-        "current": 24990,
-        "changedAt": "2026-11-27T18:41:28.317Z",
-        "variantLabel": "50X8CM"
-      }
+      "firstSeenAt": "2026-11-23T20:49:40.902Z"
     },
     {
       "store": "Buen Puerto",
@@ -10336,23 +9667,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Sillon ali kraft",
-      "price": 410990,
-      "prices": {
-        "efectivo": 328792,
-        "transferencia": 390441,
-        "tarjeta": 410990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1000592039-01fc67845a19967be117267055859480-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/sillon-ali-kraft/",
-      "category": "sillones",
-      "firstSeenAt": "2026-10-05T17:47:25.083Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Silla Hamburg",
       "price": 119990,
       "prices": {
@@ -10522,6 +9836,23 @@
       "firstSeenAt": "2026-09-16T14:03:11.425Z"
     },
     {
+      "store": "Magnolias Deco",
+      "name": "Sillon ali kraft",
+      "price": 410990,
+      "prices": {
+        "efectivo": 328792,
+        "transferencia": 390441,
+        "tarjeta": 410990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1000592039-01fc67845a19967be117267055859480-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/sillon-ali-kraft/",
+      "category": "sillones",
+      "firstSeenAt": "2026-10-05T17:47:25.083Z"
+    },
+    {
       "store": "Chula Muebles",
       "name": "Silla cabecera tapizada",
       "price": 148750,
@@ -10651,22 +9982,6 @@
     },
     {
       "store": "Chula Muebles",
-      "name": "Matero doble sin apoyabrazos",
-      "price": 173750,
-      "prices": {
-        "efectivo": 139000,
-        "transferencia": 173750
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-09-160552-f3413dae147791a78817653071616421-640-0.webp",
-      "inStock": true,
-      "variantLabel": "IVORY",
-      "url": "https://chulamuebles.com/productos/matero-doble-sin-apoyabrazo/",
-      "category": "sillones",
-      "firstSeenAt": "2026-11-05T17:04:41.947Z"
-    },
-    {
-      "store": "Chula Muebles",
       "name": "Sillón Matero Marce",
       "price": 174875,
       "prices": {
@@ -10678,6 +9993,22 @@
       "inStock": true,
       "variantLabel": "Arena",
       "url": "https://chulamuebles.com/productos/sillon-matero-marce-eurzf/",
+      "category": "sillones",
+      "firstSeenAt": "2026-11-05T17:04:41.947Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Matero doble sin apoyabrazos",
+      "price": 173750,
+      "prices": {
+        "efectivo": 139000,
+        "transferencia": 173750
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-09-160552-f3413dae147791a78817653071616421-640-0.webp",
+      "inStock": true,
+      "variantLabel": "IVORY",
+      "url": "https://chulamuebles.com/productos/matero-doble-sin-apoyabrazo/",
       "category": "sillones",
       "firstSeenAt": "2026-11-05T17:04:41.947Z"
     },
@@ -11460,6 +10791,134 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-comedor-alamo-redonda1/",
       "category": "mesas-de-comedor",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de comedor pata trapezoidal",
+      "price": 622500,
+      "prices": {
+        "efectivo": 498000,
+        "transferencia": 622500
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-28-152739-989d413beefbf98a2317643545424607-640-0.webp",
+      "inStock": true,
+      "variantLabel": "1.4 mts.",
+      "url": "https://chulamuebles.com/productos/mesa-de-comedor-trapezoidal/",
+      "category": "mesas-de-comedor",
+      "firstSeenAt": "2026-11-28T17:19:17.648Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de comedor pata V",
+      "price": 622500,
+      "prices": {
+        "efectivo": 498000,
+        "transferencia": 622500
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-02-144141-3b40a914fc423f98d517646972925544-640-0.webp",
+      "inStock": true,
+      "variantLabel": "1,40 M",
+      "url": "https://chulamuebles.com/productos/mesa-de-comedor-pata-v/",
+      "category": "mesas-de-comedor",
+      "firstSeenAt": "2026-11-28T17:19:17.648Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de comedor redonda",
+      "price": 611250,
+      "prices": {
+        "efectivo": 489000,
+        "transferencia": 611250
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-02-142353-43d977bcb04dc5f74a17646962318880-640-0.webp",
+      "inStock": true,
+      "variantLabel": "1",
+      "url": "https://chulamuebles.com/productos/mesa-de-comedor-redonda/",
+      "category": "mesas-de-comedor",
+      "firstSeenAt": "2026-11-28T17:19:17.648Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de Comedor Oval",
+      "price": 511250,
+      "prices": {
+        "efectivo": 409000,
+        "transferencia": 511250
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/whatsapp-image-2026-06-25-at-1-41-22-pm-527c191d5439625a6117825014316267-640-0.webp",
+      "inStock": true,
+      "variantLabel": "1,40 x 0,80",
+      "url": "https://chulamuebles.com/productos/mesa-de-comedor-oval-1hmpd/",
+      "category": "mesas-de-comedor",
+      "firstSeenAt": "2026-11-28T17:19:17.648Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de comedor Paraíso",
+      "price": 586250,
+      "prices": {
+        "efectivo": 469000,
+        "transferencia": 586250
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-02-151417-68ab52b71601549c5517646992465440-640-0.webp",
+      "inStock": true,
+      "variantLabel": "1,40x0,80",
+      "url": "https://chulamuebles.com/productos/mesa-de-comedor-paraiso/",
+      "category": "mesas-de-comedor",
+      "firstSeenAt": "2026-11-28T17:19:17.648Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de comedor pata ancha",
+      "price": 411250,
+      "prices": {
+        "efectivo": 329000,
+        "transferencia": 411250
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-05-123820-4c33cdf49d71e1b3f417649491041550-640-0.webp",
+      "inStock": true,
+      "variantLabel": "1",
+      "url": "https://chulamuebles.com/productos/mesa-de-comedor-pata-ancha/",
+      "category": "mesas-de-comedor",
+      "firstSeenAt": "2026-11-28T17:19:17.648Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de comedor paraíso pata hierro",
+      "price": 561250,
+      "prices": {
+        "efectivo": 449000,
+        "transferencia": 561250
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-23-133157-ce707a310b40b1775017665075295711-640-0.webp",
+      "inStock": true,
+      "variantLabel": "1,40 m",
+      "url": "https://chulamuebles.com/productos/mesa-de-comedor-paraiso-pata-hierro-q2ser/",
+      "category": "mesas-de-comedor",
+      "firstSeenAt": "2026-11-28T17:19:17.648Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de Comedor Varillada",
+      "price": 711250,
+      "prices": {
+        "efectivo": 569000,
+        "transferencia": 711250
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-05-153512-519bed81c4220a8b3317649597206456-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-comedor-varillada/",
+      "category": "mesas-de-comedor",
+      "firstSeenAt": "2026-11-28T17:19:17.648Z"
     },
     {
       "store": "Buen Puerto",
@@ -12309,6 +11768,22 @@
     },
     {
       "store": "Chula Muebles",
+      "name": "Estanteria Valen",
+      "price": 136250,
+      "prices": {
+        "efectivo": 109000,
+        "transferencia": 136250
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/watermarked_img_6712167849706952401-ad5efab461e3945d8b17912982313069-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/estanteria-vertical-vimyq/",
+      "category": "bibliotecas",
+      "firstSeenAt": "2026-11-25T18:57:14.046Z"
+    },
+    {
+      "store": "Chula Muebles",
       "name": "Estantería Marruecos",
       "price": 349875,
       "prices": {
@@ -12336,22 +11811,6 @@
       "inStock": true,
       "variantLabel": null,
       "url": "https://chulamuebles.com/productos/biblioteca-santi/",
-      "category": "bibliotecas",
-      "firstSeenAt": "2026-11-25T18:57:14.046Z"
-    },
-    {
-      "store": "Chula Muebles",
-      "name": "Estanteria Valen",
-      "price": 136250,
-      "prices": {
-        "efectivo": 109000,
-        "transferencia": 136250
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/watermarked_img_6712167849706952401-ad5efab461e3945d8b17912982313069-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://chulamuebles.com/productos/estanteria-vertical-vimyq/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-11-25T18:57:14.046Z"
     },

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T06:28:57.498Z",
+  "updatedAt": "2026-12-03T10:56:13.611Z",
   "categories": [
     {
       "id": "mesas-de-luz",
@@ -1734,6 +1734,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "MESA DE LUZ BARI",
+      "price": 114990,
+      "prices": {
+        "efectivo": 91992,
+        "transferencia": 103491,
+        "tarjeta": 114990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-44-c269716bbb02f3cd7017870689133169-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-bari/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-03T10:56:13.611Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "MESA DE LUZ CATANIA",
       "price": 159990,
       "prices": {
@@ -1904,6 +1921,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "MESA RATONA ORGÁNICA",
+      "price": 350000,
+      "prices": {
+        "efectivo": 280000,
+        "transferencia": 315000,
+        "tarjeta": 350000
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/img_4381-9c5a10ce7ef88a5b3117958777067381-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-organica-os6rv/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-03T10:56:13.611Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "MESA RATONA OVALADA LECCE 100 CM",
       "price": 224990,
       "prices": {
@@ -2039,40 +2073,6 @@
       "firstSeenAt": "2026-11-02T19:05:20.818Z"
     },
     {
-      "store": "Buen Puerto",
-      "name": "PERCHERO BOTONES",
-      "price": 19990,
-      "prices": {
-        "efectivo": 15992,
-        "transferencia": 17991,
-        "tarjeta": 19990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t131341-835-2e1e2637a8888ff5dd17867240361391-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones1/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-02T19:05:20.818Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "PERCHERO BOTONES",
-      "price": 24990,
-      "prices": {
-        "efectivo": 19992,
-        "transferencia": 22491,
-        "tarjeta": 24990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t124211-304-a14e9055818f6c3a7e17867221480220-640-0.webp",
-      "inStock": true,
-      "variantLabel": "50X8CM",
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-23T20:49:40.902Z"
-    },
-    {
       "store": "Raíz Negra",
       "name": "Mesa de Luz Siena",
       "price": 495000,
@@ -2139,6 +2139,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-multifuncion-elara-dirle/",
       "category": "comodas",
       "firstSeenAt": "2026-11-22T16:51:50.682Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack vajillero Numa",
+      "price": 444990,
+      "prices": {
+        "efectivo": 355992,
+        "transferencia": 422741,
+        "tarjeta": 444990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-4-jun-2026-07_25_52-p-m-84ebd7254829a506c417806120444760-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-numa-1i8zt/",
+      "category": "comodas",
+      "firstSeenAt": "2026-09-03T13:14:03.562Z"
     },
     {
       "store": "Magnolias Deco",
@@ -2309,23 +2326,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/aparador-margot-on2jr/",
       "category": "comodas",
       "firstSeenAt": "2026-11-05T17:04:41.947Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack vajillero Numa",
-      "price": 444990,
-      "prices": {
-        "efectivo": 355992,
-        "transferencia": 422741,
-        "tarjeta": 444990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-4-jun-2026-07_25_52-p-m-84ebd7254829a506c417806120444760-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-numa-1i8zt/",
-      "category": "comodas",
-      "firstSeenAt": "2026-09-03T13:14:03.562Z"
     },
     {
       "store": "Magnolias Deco",
@@ -5114,6 +5114,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "MESA DE LUZ BARI",
+      "price": 114990,
+      "prices": {
+        "efectivo": 91992,
+        "transferencia": 103491,
+        "tarjeta": 114990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-44-c269716bbb02f3cd7017870689133169-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-bari/",
+      "category": "percheros",
+      "firstSeenAt": "2026-12-03T10:56:13.611Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "MESA DE LUZ CATANIA",
       "price": 159990,
       "prices": {
@@ -5284,6 +5301,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "MESA RATONA ORGÁNICA",
+      "price": 350000,
+      "prices": {
+        "efectivo": 280000,
+        "transferencia": 315000,
+        "tarjeta": 350000
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/img_4381-9c5a10ce7ef88a5b3117958777067381-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-organica-os6rv/",
+      "category": "percheros",
+      "firstSeenAt": "2026-12-03T10:56:13.611Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "MESA RATONA OVALADA LECCE 100 CM",
       "price": 224990,
       "prices": {
@@ -5417,40 +5451,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-bolzano/",
       "category": "percheros",
       "firstSeenAt": "2026-11-02T19:05:20.818Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "PERCHERO BOTONES",
-      "price": 19990,
-      "prices": {
-        "efectivo": 15992,
-        "transferencia": 17991,
-        "tarjeta": 19990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t131341-835-2e1e2637a8888ff5dd17867240361391-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones1/",
-      "category": "percheros",
-      "firstSeenAt": "2026-11-02T19:05:20.818Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "PERCHERO BOTONES",
-      "price": 24990,
-      "prices": {
-        "efectivo": 19992,
-        "transferencia": 22491,
-        "tarjeta": 24990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t124211-304-a14e9055818f6c3a7e17867221480220-640-0.webp",
-      "inStock": true,
-      "variantLabel": "50X8CM",
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
-      "category": "percheros",
-      "firstSeenAt": "2026-11-23T20:49:40.902Z"
     },
     {
       "store": "Magnolias Deco",
@@ -5624,6 +5624,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Rack Futura",
+      "price": 464990,
+      "prices": {
+        "efectivo": 371992,
+        "transferencia": 441741,
+        "tarjeta": 464990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001527905-264a94bb35604713d117926336103054-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-futura-tnmyp/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Vajillero Rack Fibras naturales - 180cm",
       "price": 464990,
       "prices": {
@@ -5638,6 +5655,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/vajillero-rack-fibras-naturales-180cm/",
       "category": "rack-tv",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack Triton",
+      "price": 383990,
+      "prices": {
+        "efectivo": 307192,
+        "transferencia": 364791,
+        "tarjeta": 383990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-27-ago-2026-03_07_00-p-m-bcc9131acccec6bafc17878540387395-640-0.webp",
+      "inStock": true,
+      "variantLabel": "160cm",
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-triton-1yufd/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-08-27T19:24:38.941Z"
     },
     {
       "store": "Magnolias Deco",
@@ -5721,6 +5755,23 @@
       "inStock": true,
       "variantLabel": "Rack Atlas 160cm",
       "url": "https://www.magnoliasdeco.com.ar/productos/rack-atlas-160cm-avoap/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-09-03T13:14:03.562Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack vajillero Numa",
+      "price": 444990,
+      "prices": {
+        "efectivo": 355992,
+        "transferencia": 422741,
+        "tarjeta": 444990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-4-jun-2026-07_25_52-p-m-84ebd7254829a506c417806120444760-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-numa-1i8zt/",
       "category": "rack-tv",
       "firstSeenAt": "2026-09-03T13:14:03.562Z"
     },
@@ -5879,6 +5930,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Rack antares",
+      "price": 424990,
+      "prices": {
+        "efectivo": 339992,
+        "transferencia": 403741,
+        "tarjeta": 424990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001174226-d46de7e0f44e64ee7f17701601233084-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-antares/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Mueble Bajo Multifuncion",
       "price": 232990,
       "prices": {
@@ -5910,40 +5978,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/rack-multifuncion-samara-2gibx/",
       "category": "rack-tv",
       "firstSeenAt": "2026-11-22T16:51:50.682Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack Futura",
-      "price": 464990,
-      "prices": {
-        "efectivo": 371992,
-        "transferencia": 441741,
-        "tarjeta": 464990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001527905-264a94bb35604713d117926336103054-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-futura-tnmyp/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack Triton",
-      "price": 383990,
-      "prices": {
-        "efectivo": 307192,
-        "transferencia": 364791,
-        "tarjeta": 383990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-27-ago-2026-03_07_00-p-m-bcc9131acccec6bafc17878540387395-640-0.webp",
-      "inStock": false,
-      "variantLabel": "160cm",
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-triton-1yufd/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-08-27T19:24:38.941Z"
     },
     {
       "store": "Magnolias Deco",
@@ -6032,23 +6066,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Rack vajillero Numa",
-      "price": 444990,
-      "prices": {
-        "efectivo": 355992,
-        "transferencia": 422741,
-        "tarjeta": 444990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-4-jun-2026-07_25_52-p-m-84ebd7254829a506c417806120444760-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-numa-1i8zt/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-09-03T13:14:03.562Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Aparador Colonial 200cm",
       "price": 585990,
       "prices": {
@@ -6095,23 +6112,6 @@
       "inStock": false,
       "variantLabel": "120x40x60",
       "url": "https://www.magnoliasdeco.com.ar/productos/rack-varillado-puertas-corredizas/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack antares",
-      "price": 424990,
-      "prices": {
-        "efectivo": 339992,
-        "transferencia": 403741,
-        "tarjeta": 424990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001174226-d46de7e0f44e64ee7f17701601233084-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-antares/",
       "category": "rack-tv",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -7027,6 +7027,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "MESA DE LUZ BARI",
+      "price": 114990,
+      "prices": {
+        "efectivo": 91992,
+        "transferencia": 103491,
+        "tarjeta": 114990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-44-c269716bbb02f3cd7017870689133169-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-bari/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-12-03T10:56:13.611Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "MESA DE LUZ CATANIA",
       "price": 159990,
       "prices": {
@@ -7197,6 +7214,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "MESA RATONA ORGÁNICA",
+      "price": 350000,
+      "prices": {
+        "efectivo": 280000,
+        "transferencia": 315000,
+        "tarjeta": 350000
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/img_4381-9c5a10ce7ef88a5b3117958777067381-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-organica-os6rv/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-12-03T10:56:13.611Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "MESA RATONA OVALADA LECCE 100 CM",
       "price": 224990,
       "prices": {
@@ -7330,40 +7364,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-bolzano/",
       "category": "rack-tv",
       "firstSeenAt": "2026-11-02T19:05:20.818Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "PERCHERO BOTONES",
-      "price": 19990,
-      "prices": {
-        "efectivo": 15992,
-        "transferencia": 17991,
-        "tarjeta": 19990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t131341-835-2e1e2637a8888ff5dd17867240361391-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones1/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-11-02T19:05:20.818Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "PERCHERO BOTONES",
-      "price": 24990,
-      "prices": {
-        "efectivo": 19992,
-        "transferencia": 22491,
-        "tarjeta": 24990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t124211-304-a14e9055818f6c3a7e17867221480220-640-0.webp",
-      "inStock": true,
-      "variantLabel": "50X8CM",
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-11-23T20:49:40.902Z"
     },
     {
       "store": "Raíz Negra",
@@ -8919,6 +8919,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "MESA DE LUZ BARI",
+      "price": 114990,
+      "prices": {
+        "efectivo": 91992,
+        "transferencia": 103491,
+        "tarjeta": 114990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-44-c269716bbb02f3cd7017870689133169-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-bari/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-12-03T10:56:13.611Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "MESA DE LUZ CATANIA",
       "price": 159990,
       "prices": {
@@ -9089,6 +9106,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "MESA RATONA ORGÁNICA",
+      "price": 350000,
+      "prices": {
+        "efectivo": 280000,
+        "transferencia": 315000,
+        "tarjeta": 350000
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/img_4381-9c5a10ce7ef88a5b3117958777067381-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-ratona-organica-os6rv/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-12-03T10:56:13.611Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "MESA RATONA OVALADA LECCE 100 CM",
       "price": 224990,
       "prices": {
@@ -9222,40 +9256,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-bolzano/",
       "category": "recibidores-consolas",
       "firstSeenAt": "2026-11-02T19:05:20.818Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "PERCHERO BOTONES",
-      "price": 19990,
-      "prices": {
-        "efectivo": 15992,
-        "transferencia": 17991,
-        "tarjeta": 19990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t131341-835-2e1e2637a8888ff5dd17867240361391-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones1/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-02T19:05:20.818Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "PERCHERO BOTONES",
-      "price": 24990,
-      "prices": {
-        "efectivo": 19992,
-        "transferencia": 22491,
-        "tarjeta": 24990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t124211-304-a14e9055818f6c3a7e17867221480220-640-0.webp",
-      "inStock": true,
-      "variantLabel": "50X8CM",
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-23T20:49:40.902Z"
     },
     {
       "store": "Raíz Negra",
@@ -9531,23 +9531,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Puff sillon Nido",
-      "price": 359990,
-      "prices": {
-        "efectivo": 287992,
-        "transferencia": 341991,
-        "tarjeta": 359990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20260401_101819-9bed29b2837e77fefd17750924832879-640-0.webp",
-      "inStock": true,
-      "variantLabel": "Puff sillon Nido 120x120 cm",
-      "url": "https://www.magnoliasdeco.com.ar/productos/sofa-refugio-multiuso-1oy3q/",
-      "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Silla tapizada antimancha",
       "price": 124990,
       "prices": {
@@ -9579,23 +9562,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/silla-wishbone/",
       "category": "sillones",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Sillon milan con apoyabrazos antimancha",
-      "price": 176990,
-      "prices": {
-        "efectivo": 141592,
-        "transferencia": 168141,
-        "tarjeta": 176990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20230131_153722-14fa12f3d1ad5e542217172034574903-640-0.webp",
-      "inStock": true,
-      "variantLabel": "Gris",
-      "url": "https://www.magnoliasdeco.com.ar/productos/sillon-milan-con-apoyabrazos-antimancha1/",
-      "category": "sillones",
-      "firstSeenAt": "2026-08-31T16:41:29.721Z"
     },
     {
       "store": "Magnolias Deco",
@@ -9837,6 +9803,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Puff sillon Nido",
+      "price": 359990,
+      "prices": {
+        "efectivo": 287992,
+        "transferencia": 341991,
+        "tarjeta": 359990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20260401_101819-9bed29b2837e77fefd17750924832879-640-0.webp",
+      "inStock": false,
+      "variantLabel": "Puff sillon Nido 120x120 cm",
+      "url": "https://www.magnoliasdeco.com.ar/productos/sofa-refugio-multiuso-1oy3q/",
+      "category": "sillones",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Sillon cabecero antimancha",
       "price": 176990,
       "prices": {
@@ -9851,6 +9834,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/sillon-cabecero-antimancha/",
       "category": "sillones",
       "firstSeenAt": "2026-10-08T16:06:45.937Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Sillon milan con apoyabrazos antimancha",
+      "price": 176990,
+      "prices": {
+        "efectivo": 141592,
+        "transferencia": 168141,
+        "tarjeta": 176990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20230131_153722-14fa12f3d1ad5e542217172034574903-640-0.webp",
+      "inStock": false,
+      "variantLabel": "Gris",
+      "url": "https://www.magnoliasdeco.com.ar/productos/sillon-milan-con-apoyabrazos-antimancha1/",
+      "category": "sillones",
+      "firstSeenAt": "2026-08-31T16:41:29.721Z"
     },
     {
       "store": "Magnolias Deco",
@@ -11139,13 +11139,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/carrito-organizador-5-estantes-15x40x107-110fp/",
       "category": "bibliotecas",
-      "firstSeenAt": "2026-11-07T15:22:46.701Z",
-      "priceChange": {
-        "previous": 109990,
-        "current": 119990,
-        "changedAt": "2026-12-02T06:28:57.498Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-07T15:22:46.701Z"
     },
     {
       "store": "Magnolias Deco",
@@ -11251,6 +11245,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Biblioteca Mini",
+      "price": 30990,
+      "prices": {
+        "efectivo": 24792,
+        "transferencia": 29441,
+        "tarjeta": 30990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/img_9722-1-473bfe3d338cf2ecb817210059199741-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-mini/",
+      "category": "bibliotecas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Biblioteca mini alpina",
       "price": 30990,
       "prices": {
@@ -11280,6 +11291,23 @@
       "inStock": true,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-fondo-varillado-120x120/",
+      "category": "bibliotecas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Biblioteca de Fibras 50x70",
+      "price": 167990,
+      "prices": {
+        "efectivo": 134392,
+        "transferencia": 159591,
+        "tarjeta": 167990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001375870-9b61f83d064b9c303317838742052712-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-de-fibras-50x70-84reg/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -11574,23 +11602,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Biblioteca Mini",
-      "price": 30990,
-      "prices": {
-        "efectivo": 24792,
-        "transferencia": 29441,
-        "tarjeta": 30990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/img_9722-1-473bfe3d338cf2ecb817210059199741-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-mini/",
-      "category": "bibliotecas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Estanteria de Pared",
       "price": 39990,
       "prices": {
@@ -11605,23 +11616,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/estamteria-de-pared-8kv1a/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-08-30T14:17:56.233Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Biblioteca de Fibras 50x70",
-      "price": 167990,
-      "prices": {
-        "efectivo": 134392,
-        "transferencia": 159591,
-        "tarjeta": 167990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001375870-9b61f83d064b9c303317838742052712-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-de-fibras-50x70-84reg/",
-      "category": "bibliotecas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Magnolias Deco",
@@ -12008,6 +12002,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Zapatero Banco Asha",
+      "price": 121990,
+      "prices": {
+        "efectivo": 97592,
+        "transferencia": 115891,
+        "tarjeta": 121990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001340100-f7baa66e7e891f62db17818279241141-640-0.webp",
+      "inStock": true,
+      "variantLabel": "Zapatero Asha 60cm",
+      "url": "https://www.magnoliasdeco.com.ar/productos/zapatero-banco-asha-1gpb6/",
+      "category": "zapateros",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Zapatero triple",
       "price": 80990,
       "prices": {
@@ -12122,23 +12133,6 @@
       "inStock": false,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/zapatero-milos-ncgtl/",
-      "category": "zapateros",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Zapatero Banco Asha",
-      "price": 121990,
-      "prices": {
-        "efectivo": 97592,
-        "transferencia": 115891,
-        "tarjeta": 121990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001340100-f7baa66e7e891f62db17818279241141-640-0.webp",
-      "inStock": false,
-      "variantLabel": "Zapatero Asha 60cm",
-      "url": "https://www.magnoliasdeco.com.ar/productos/zapatero-banco-asha-1gpb6/",
       "category": "zapateros",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },

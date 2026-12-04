@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T10:56:13.611Z",
+  "updatedAt": "2026-12-04T17:42:19.248Z",
   "categories": [
     {
       "id": "mesas-de-luz",
@@ -1394,23 +1394,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "BIBLIOTECA LUCCA 80CM",
-      "price": 179990,
-      "prices": {
-        "efectivo": 143992,
-        "transferencia": 161991,
-        "tarjeta": 179990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/img_3618-a29f373fde71e029ae17888740683557-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-12-02T06:28:57.498Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "COMODA 6 CAJONES 140CM",
       "price": 449990,
       "prices": {
@@ -1700,23 +1683,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "MESA ARRIME REDONDA",
-      "price": 129990,
-      "prices": {
-        "efectivo": 103992,
-        "transferencia": 116991,
-        "tarjeta": 129990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-43-9c853ab08c0281b14917870688926468-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime-redonda/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "MESA AUXILIAR 70CM",
       "price": 99990,
       "prices": {
@@ -1748,23 +1714,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-bari/",
       "category": "mesas-de-luz",
       "firstSeenAt": "2026-12-03T10:56:13.611Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "MESA DE LUZ CATANIA",
-      "price": 159990,
-      "prices": {
-        "efectivo": 127992,
-        "transferencia": 143991,
-        "tarjeta": 159990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-46-57ae56010731d8b03017870689591315-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-catania/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-14T15:30:32.983Z"
     },
     {
       "store": "Buen Puerto",
@@ -2071,6 +2020,57 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-bolzano/",
       "category": "mesas-de-luz",
       "firstSeenAt": "2026-11-02T19:05:20.818Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO BOTONES",
+      "price": 19990,
+      "prices": {
+        "efectivo": 15992,
+        "transferencia": 17991,
+        "tarjeta": 19990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t131341-835-2e1e2637a8888ff5dd17867240361391-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones1/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-04T17:42:19.248Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO BOTONES",
+      "price": 24990,
+      "prices": {
+        "efectivo": 19992,
+        "transferencia": 22491,
+        "tarjeta": 24990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t124211-304-a14e9055818f6c3a7e17867221480220-640-0.webp",
+      "inStock": true,
+      "variantLabel": "50X8CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-04T17:42:19.248Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO DE PARED 100CM",
+      "price": 46990,
+      "prices": {
+        "efectivo": 37592,
+        "transferencia": 42291,
+        "tarjeta": 46990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-4ef74449b02d2f20dd17870720499495-640-0.webp",
+      "inStock": true,
+      "variantLabel": "100 CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-100cm/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-04T17:42:19.248Z"
     },
     {
       "store": "Raíz Negra",
@@ -2953,23 +2953,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Mesa Ratona Axis",
-      "price": 199990,
-      "prices": {
-        "efectivo": 159992,
-        "transferencia": 189991,
-        "tarjeta": 199990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001420840-2308792093ef9bd28a17866430826255-640-0.webp",
-      "inStock": true,
-      "variantLabel": "Mesa Ratona Axis 100cm",
-      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-ratona-axis-1f44k/",
-      "category": "mesas-ratonas",
-      "firstSeenAt": "2026-08-14T09:57:45.561Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Mesa baja Chapa Terracota",
       "price": 279990,
       "prices": {
@@ -3123,23 +3106,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Mesa ratona pucara 80cm",
-      "price": 199990,
-      "prices": {
-        "efectivo": 159992,
-        "transferencia": 189991,
-        "tarjeta": 199990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001141113-512a417c28dcdaeef617674506576238-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-ratona-pucara-80cm/",
-      "category": "mesas-ratonas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Mesa ratona de hilo kraft 80x40x40",
       "price": 209990,
       "prices": {
@@ -3205,6 +3171,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/juego-de-mesas-ratonas-redondas-e18s6/",
       "category": "mesas-ratonas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Mesa Ratona Axis",
+      "price": 199990,
+      "prices": {
+        "efectivo": 159992,
+        "transferencia": 189991,
+        "tarjeta": 199990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001420840-2308792093ef9bd28a17866430826255-640-0.webp",
+      "inStock": false,
+      "variantLabel": "Mesa Ratona Axis 100cm",
+      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-ratona-axis-1f44k/",
+      "category": "mesas-ratonas",
+      "firstSeenAt": "2026-08-14T09:57:45.561Z"
     },
     {
       "store": "Magnolias Deco",
@@ -3339,6 +3322,23 @@
       "inStock": false,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-ratona-pucara-60cm/",
+      "category": "mesas-ratonas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Mesa ratona pucara 80cm",
+      "price": 199990,
+      "prices": {
+        "efectivo": 159992,
+        "transferencia": 189991,
+        "tarjeta": 199990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001141113-512a417c28dcdaeef617674506576238-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-ratona-pucara-80cm/",
       "category": "mesas-ratonas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -4605,38 +4605,6 @@
       "firstSeenAt": "2026-11-19T17:57:09.976Z"
     },
     {
-      "store": "Chula Muebles",
-      "name": "Perchero de apoyo",
-      "price": 62375,
-      "prices": {
-        "efectivo": 49900,
-        "transferencia": 62375
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-26-125353-c467731f62aac7a78c17641724425263-640-0.webp",
-      "inStock": true,
-      "variantLabel": "1 punta",
-      "url": "https://chulamuebles.com/productos/perchero-de-apoyo/",
-      "category": "percheros",
-      "firstSeenAt": "2026-11-25T18:57:14.046Z"
-    },
-    {
-      "store": "Chula Muebles",
-      "name": "Recibidor Perchero y zapatero",
-      "price": 261250,
-      "prices": {
-        "efectivo": 209000,
-        "transferencia": 261250
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-28-153846-73397226325e36392317643551374966-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://chulamuebles.com/productos/recibidor-perchero-y-zapatero/",
-      "category": "percheros",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
       "store": "Buen Puerto",
       "name": "BANCO DE ALAMO 70X25X45CM",
       "price": 120990,
@@ -4771,23 +4739,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca-120cm/",
       "category": "percheros",
       "firstSeenAt": "2026-09-25T14:26:06.891Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "BIBLIOTECA LUCCA 80CM",
-      "price": 179990,
-      "prices": {
-        "efectivo": 143992,
-        "transferencia": 161991,
-        "tarjeta": 179990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/img_3618-a29f373fde71e029ae17888740683557-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca/",
-      "category": "percheros",
-      "firstSeenAt": "2026-12-02T06:28:57.498Z"
     },
     {
       "store": "Buen Puerto",
@@ -5080,23 +5031,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "MESA ARRIME REDONDA",
-      "price": 129990,
-      "prices": {
-        "efectivo": 103992,
-        "transferencia": 116991,
-        "tarjeta": 129990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-43-9c853ab08c0281b14917870688926468-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime-redonda/",
-      "category": "percheros",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "MESA AUXILIAR 70CM",
       "price": 99990,
       "prices": {
@@ -5128,23 +5062,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-bari/",
       "category": "percheros",
       "firstSeenAt": "2026-12-03T10:56:13.611Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "MESA DE LUZ CATANIA",
-      "price": 159990,
-      "prices": {
-        "efectivo": 127992,
-        "transferencia": 143991,
-        "tarjeta": 159990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-46-57ae56010731d8b03017870689591315-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-catania/",
-      "category": "percheros",
-      "firstSeenAt": "2026-11-14T15:30:32.983Z"
     },
     {
       "store": "Buen Puerto",
@@ -5453,6 +5370,57 @@
       "firstSeenAt": "2026-11-02T19:05:20.818Z"
     },
     {
+      "store": "Buen Puerto",
+      "name": "PERCHERO BOTONES",
+      "price": 19990,
+      "prices": {
+        "efectivo": 15992,
+        "transferencia": 17991,
+        "tarjeta": 19990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t131341-835-2e1e2637a8888ff5dd17867240361391-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones1/",
+      "category": "percheros",
+      "firstSeenAt": "2026-12-04T17:42:19.248Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO BOTONES",
+      "price": 24990,
+      "prices": {
+        "efectivo": 19992,
+        "transferencia": 22491,
+        "tarjeta": 24990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t124211-304-a14e9055818f6c3a7e17867221480220-640-0.webp",
+      "inStock": true,
+      "variantLabel": "50X8CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
+      "category": "percheros",
+      "firstSeenAt": "2026-12-04T17:42:19.248Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO DE PARED 100CM",
+      "price": 46990,
+      "prices": {
+        "efectivo": 37592,
+        "transferencia": 42291,
+        "tarjeta": 46990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-4ef74449b02d2f20dd17870720499495-640-0.webp",
+      "inStock": true,
+      "variantLabel": "100 CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-100cm/",
+      "category": "percheros",
+      "firstSeenAt": "2026-12-04T17:42:19.248Z"
+    },
+    {
       "store": "Magnolias Deco",
       "name": "Rack Litoral",
       "price": 329990,
@@ -5500,23 +5468,6 @@
       "inStock": true,
       "variantLabel": "Rack mareas x160",
       "url": "https://www.magnoliasdeco.com.ar/productos/rack-mareas/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack Fibras Naturales",
-      "price": 323990,
-      "prices": {
-        "efectivo": 259192,
-        "transferencia": 307791,
-        "tarjeta": 323990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/rack-fibras-naturales7-3407896221d32f6d2f16563354370043-640-0.webp",
-      "inStock": true,
-      "variantLabel": "120x40x60",
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-fibras-naturales/",
       "category": "rack-tv",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -5978,6 +5929,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/rack-multifuncion-samara-2gibx/",
       "category": "rack-tv",
       "firstSeenAt": "2026-11-22T16:51:50.682Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack Fibras Naturales",
+      "price": 323990,
+      "prices": {
+        "efectivo": 259192,
+        "transferencia": 307791,
+        "tarjeta": 323990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/rack-fibras-naturales7-3407896221d32f6d2f16563354370043-640-0.webp",
+      "inStock": false,
+      "variantLabel": "120x40x60",
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-fibras-naturales/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Magnolias Deco",
@@ -6687,23 +6655,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "BIBLIOTECA LUCCA 80CM",
-      "price": 179990,
-      "prices": {
-        "efectivo": 143992,
-        "transferencia": 161991,
-        "tarjeta": 179990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/img_3618-a29f373fde71e029ae17888740683557-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-12-02T06:28:57.498Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "COMODA 6 CAJONES 140CM",
       "price": 449990,
       "prices": {
@@ -6993,23 +6944,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "MESA ARRIME REDONDA",
-      "price": 129990,
-      "prices": {
-        "efectivo": 103992,
-        "transferencia": 116991,
-        "tarjeta": 129990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-43-9c853ab08c0281b14917870688926468-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime-redonda/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "MESA AUXILIAR 70CM",
       "price": 99990,
       "prices": {
@@ -7041,23 +6975,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-bari/",
       "category": "rack-tv",
       "firstSeenAt": "2026-12-03T10:56:13.611Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "MESA DE LUZ CATANIA",
-      "price": 159990,
-      "prices": {
-        "efectivo": 127992,
-        "transferencia": 143991,
-        "tarjeta": 159990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-46-57ae56010731d8b03017870689591315-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-catania/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-11-14T15:30:32.983Z"
     },
     {
       "store": "Buen Puerto",
@@ -7364,6 +7281,57 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-bolzano/",
       "category": "rack-tv",
       "firstSeenAt": "2026-11-02T19:05:20.818Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO BOTONES",
+      "price": 19990,
+      "prices": {
+        "efectivo": 15992,
+        "transferencia": 17991,
+        "tarjeta": 19990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t131341-835-2e1e2637a8888ff5dd17867240361391-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones1/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-12-04T17:42:19.248Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO BOTONES",
+      "price": 24990,
+      "prices": {
+        "efectivo": 19992,
+        "transferencia": 22491,
+        "tarjeta": 24990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t124211-304-a14e9055818f6c3a7e17867221480220-640-0.webp",
+      "inStock": true,
+      "variantLabel": "50X8CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-12-04T17:42:19.248Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO DE PARED 100CM",
+      "price": 46990,
+      "prices": {
+        "efectivo": 37592,
+        "transferencia": 42291,
+        "tarjeta": 46990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-4ef74449b02d2f20dd17870720499495-640-0.webp",
+      "inStock": true,
+      "variantLabel": "100 CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-100cm/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-12-04T17:42:19.248Z"
     },
     {
       "store": "Raíz Negra",
@@ -8579,23 +8547,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "BIBLIOTECA LUCCA 80CM",
-      "price": 179990,
-      "prices": {
-        "efectivo": 143992,
-        "transferencia": 161991,
-        "tarjeta": 179990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/img_3618-a29f373fde71e029ae17888740683557-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-12-02T06:28:57.498Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "COMODA 6 CAJONES 140CM",
       "price": 449990,
       "prices": {
@@ -8885,23 +8836,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "MESA ARRIME REDONDA",
-      "price": 129990,
-      "prices": {
-        "efectivo": 103992,
-        "transferencia": 116991,
-        "tarjeta": 129990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-43-9c853ab08c0281b14917870688926468-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime-redonda/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-09-11T11:34:59.908Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "MESA AUXILIAR 70CM",
       "price": 99990,
       "prices": {
@@ -8933,23 +8867,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-bari/",
       "category": "recibidores-consolas",
       "firstSeenAt": "2026-12-03T10:56:13.611Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "MESA DE LUZ CATANIA",
-      "price": 159990,
-      "prices": {
-        "efectivo": 127992,
-        "transferencia": 143991,
-        "tarjeta": 159990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-46-57ae56010731d8b03017870689591315-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-catania/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-14T15:30:32.983Z"
     },
     {
       "store": "Buen Puerto",
@@ -9256,6 +9173,57 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-bolzano/",
       "category": "recibidores-consolas",
       "firstSeenAt": "2026-11-02T19:05:20.818Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO BOTONES",
+      "price": 19990,
+      "prices": {
+        "efectivo": 15992,
+        "transferencia": 17991,
+        "tarjeta": 19990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t131341-835-2e1e2637a8888ff5dd17867240361391-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones1/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-12-04T17:42:19.248Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO BOTONES",
+      "price": 24990,
+      "prices": {
+        "efectivo": 19992,
+        "transferencia": 22491,
+        "tarjeta": 24990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t124211-304-a14e9055818f6c3a7e17867221480220-640-0.webp",
+      "inStock": true,
+      "variantLabel": "50X8CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-12-04T17:42:19.248Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO DE PARED 100CM",
+      "price": 46990,
+      "prices": {
+        "efectivo": 37592,
+        "transferencia": 42291,
+        "tarjeta": 46990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-4ef74449b02d2f20dd17870720499495-640-0.webp",
+      "inStock": true,
+      "variantLabel": "100 CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-100cm/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-12-04T17:42:19.248Z"
     },
     {
       "store": "Raíz Negra",
@@ -10131,6 +10099,23 @@
     },
     {
       "store": "Sol Palou Deco",
+      "name": "Sillon Verona",
+      "price": 2979000,
+      "prices": {
+        "efectivo": 2979000,
+        "transferencia": 2681100,
+        "tarjeta": 2979000
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/22fca706-407a-4bb8-864f-dc7d01430c91-941de04016efcf903a17963896815328-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.solpaloudeco.com.ar/productos/sillon-verona/",
+      "category": "sillones",
+      "firstSeenAt": "2026-11-26T18:48:06.075Z"
+    },
+    {
+      "store": "Sol Palou Deco",
       "name": "Sillon Nube",
       "price": 5759200,
       "prices": {
@@ -10145,23 +10130,6 @@
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-nube/",
       "category": "sillones",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Sol Palou Deco",
-      "name": "Sillon Verona",
-      "price": 2979000,
-      "prices": {
-        "efectivo": 2979000,
-        "transferencia": 2681100,
-        "tarjeta": 2979000
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/668a2176-28a7-4b07-b899-586d1f31e8d1-8d47a058f343846e0d17861309683130-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.solpaloudeco.com.ar/productos/sillon-verona/",
-      "category": "sillones",
-      "firstSeenAt": "2026-11-26T18:48:06.075Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -11194,23 +11162,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Biblioteca Aconcagua mini",
-      "price": 166990,
-      "prices": {
-        "efectivo": 133592,
-        "transferencia": 158641,
-        "tarjeta": 166990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20221025_1314161-3a582598ed516d3c5f16667146245330-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-aconcagua-mini/",
-      "category": "bibliotecas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Recibidor Tokio",
       "price": 136990,
       "prices": {
@@ -11240,6 +11191,23 @@
       "inStock": true,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/escalera-bahiana/",
+      "category": "bibliotecas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Biblioteca con puertas tailandia",
+      "price": 378990,
+      "prices": {
+        "efectivo": 303192,
+        "transferencia": 360041,
+        "tarjeta": 378990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/img_9468-1-55eacc5317c7c2ec5a17210017498346-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-con-puertas-tailandia/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -11517,6 +11485,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Verdulero 3 estantes con ruedas negro",
+      "price": 128990,
+      "prices": {
+        "efectivo": 103192,
+        "transferencia": 122541,
+        "tarjeta": 128990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20250131_171751-5878365b46a7c19de817384264563314-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/verdulero-3-estantes-con-ruedas-negro/",
+      "category": "bibliotecas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Mueble Multifuncion Beni 140x36x33 cm",
       "price": 179990,
       "prices": {
@@ -11568,6 +11553,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Biblioteca Aconcagua mini",
+      "price": 166990,
+      "prices": {
+        "efectivo": 133592,
+        "transferencia": 158641,
+        "tarjeta": 166990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20221025_1314161-3a582598ed516d3c5f16667146245330-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-aconcagua-mini/",
+      "category": "bibliotecas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Estanteria irma",
       "price": 414990,
       "prices": {
@@ -11580,23 +11582,6 @@
       "inStock": false,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/estanteria-irma/",
-      "category": "bibliotecas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Biblioteca con puertas tailandia",
-      "price": 378990,
-      "prices": {
-        "efectivo": 303192,
-        "transferencia": 360041,
-        "tarjeta": 378990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/img_9468-1-55eacc5317c7c2ec5a17210017498346-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-con-puertas-tailandia/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -11699,23 +11684,6 @@
       "inStock": false,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/estanteria-ada/",
-      "category": "bibliotecas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Verdulero 3 estantes con ruedas negro",
-      "price": 128990,
-      "prices": {
-        "efectivo": 103192,
-        "transferencia": 122541,
-        "tarjeta": 128990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20250131_171751-5878365b46a7c19de817384264563314-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/verdulero-3-estantes-con-ruedas-negro/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -12104,18 +12072,18 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Zapatero Kraft",
-      "price": 99990,
+      "name": "Zapatero cata",
+      "price": 60990,
       "prices": {
-        "efectivo": 79992,
-        "transferencia": 94991,
-        "tarjeta": 99990
+        "efectivo": 48792,
+        "transferencia": 57941,
+        "tarjeta": 60990
       },
       "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001322703-b418c87dd9ef26249917807456341813-640-0.webp",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/img_2451-712b89dedc7bef34e617172550316032-1024-1024-94ea13f7b2001009da17423877353190-640-0.webp",
       "inStock": true,
       "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/zapatero-kraft/",
+      "url": "https://www.magnoliasdeco.com.ar/productos/zapatero-cata/",
       "category": "zapateros",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -12138,18 +12106,18 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Zapatero cata",
-      "price": 60990,
+      "name": "Zapatero Kraft",
+      "price": 99990,
       "prices": {
-        "efectivo": 48792,
-        "transferencia": 57941,
-        "tarjeta": 60990
+        "efectivo": 79992,
+        "transferencia": 94991,
+        "tarjeta": 99990
       },
       "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/img_2451-712b89dedc7bef34e617172550316032-1024-1024-94ea13f7b2001009da17423877353190-640-0.webp",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001322703-b418c87dd9ef26249917807456341813-640-0.webp",
       "inStock": false,
       "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/zapatero-cata/",
+      "url": "https://www.magnoliasdeco.com.ar/productos/zapatero-kraft/",
       "category": "zapateros",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },

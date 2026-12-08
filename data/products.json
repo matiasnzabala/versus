@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T22:26:28.291Z",
+  "updatedAt": "2026-12-08T21:07:04.632Z",
   "categories": [
     {
       "id": "mesas-de-luz",
@@ -1445,6 +1445,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "BIBLIOTECA VERONA",
+      "price": 199990,
+      "prices": {
+        "efectivo": 159992,
+        "transferencia": 179991,
+        "tarjeta": 199990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/e83dd98d-e370-46fb-b29a-b874d7f883c8-3169f94263f6b9220c17582270801163-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-verona/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-08T21:07:04.632Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "COMODA 6 CAJONES 140CM",
       "price": 449990,
       "prices": {
@@ -2120,23 +2137,6 @@
       "inStock": true,
       "variantLabel": "120 CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-120-cm/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-12-07T22:26:28.291Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "PERCHERO DE PARED 60CM",
-      "price": 39990,
-      "prices": {
-        "efectivo": 31992,
-        "transferencia": 35991,
-        "tarjeta": 39990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-68a2154ce047978b9d17870720137699-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-60cm/",
       "category": "mesas-de-luz",
       "firstSeenAt": "2026-12-07T22:26:28.291Z"
     },
@@ -4024,13 +4024,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/estanteria-de-bambu-circular-enrejado-kbweq/",
       "category": "percheros",
-      "firstSeenAt": "2026-08-10T21:11:54.379Z",
-      "priceChange": {
-        "previous": 129990,
-        "current": 129993.5,
-        "changedAt": "2026-12-07T22:26:28.291Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-08-10T21:11:54.379Z"
     },
     {
       "store": "Magnolias Deco",
@@ -4848,6 +4842,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "BIBLIOTECA VERONA",
+      "price": 199990,
+      "prices": {
+        "efectivo": 159992,
+        "transferencia": 179991,
+        "tarjeta": 199990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/e83dd98d-e370-46fb-b29a-b874d7f883c8-3169f94263f6b9220c17582270801163-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-verona/",
+      "category": "percheros",
+      "firstSeenAt": "2026-12-08T21:07:04.632Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "COMODA 6 CAJONES 140CM",
       "price": 449990,
       "prices": {
@@ -5523,23 +5534,6 @@
       "inStock": true,
       "variantLabel": "120 CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-120-cm/",
-      "category": "percheros",
-      "firstSeenAt": "2026-12-07T22:26:28.291Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "PERCHERO DE PARED 60CM",
-      "price": 39990,
-      "prices": {
-        "efectivo": 31992,
-        "transferencia": 35991,
-        "tarjeta": 39990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-68a2154ce047978b9d17870720137699-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-60cm/",
       "category": "percheros",
       "firstSeenAt": "2026-12-07T22:26:28.291Z"
     },
@@ -6795,6 +6789,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "BIBLIOTECA VERONA",
+      "price": 199990,
+      "prices": {
+        "efectivo": 159992,
+        "transferencia": 179991,
+        "tarjeta": 199990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/e83dd98d-e370-46fb-b29a-b874d7f883c8-3169f94263f6b9220c17582270801163-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-verona/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-12-08T21:07:04.632Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "COMODA 6 CAJONES 140CM",
       "price": 449990,
       "prices": {
@@ -7470,23 +7481,6 @@
       "inStock": true,
       "variantLabel": "120 CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-120-cm/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-12-07T22:26:28.291Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "PERCHERO DE PARED 60CM",
-      "price": 39990,
-      "prices": {
-        "efectivo": 31992,
-        "transferencia": 35991,
-        "tarjeta": 39990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-68a2154ce047978b9d17870720137699-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-60cm/",
       "category": "rack-tv",
       "firstSeenAt": "2026-12-07T22:26:28.291Z"
     },
@@ -8687,6 +8681,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "BIBLIOTECA VERONA",
+      "price": 199990,
+      "prices": {
+        "efectivo": 159992,
+        "transferencia": 179991,
+        "tarjeta": 199990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/e83dd98d-e370-46fb-b29a-b874d7f883c8-3169f94263f6b9220c17582270801163-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-verona/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-12-08T21:07:04.632Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "COMODA 6 CAJONES 140CM",
       "price": 449990,
       "prices": {
@@ -9366,23 +9377,6 @@
       "firstSeenAt": "2026-12-07T22:26:28.291Z"
     },
     {
-      "store": "Buen Puerto",
-      "name": "PERCHERO DE PARED 60CM",
-      "price": 39990,
-      "prices": {
-        "efectivo": 31992,
-        "transferencia": 35991,
-        "tarjeta": 39990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-68a2154ce047978b9d17870720137699-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-60cm/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-12-07T22:26:28.291Z"
-    },
-    {
       "store": "Raíz Negra",
       "name": "Aparador Julia",
       "price": 704285,
@@ -9584,13 +9578,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/silla-plegable-picnic-1jkif/",
       "category": "sillones",
-      "firstSeenAt": "2026-08-26T09:37:40.263Z",
-      "priceChange": {
-        "previous": 49990,
-        "current": 49593.8,
-        "changedAt": "2026-12-07T22:26:28.291Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-08-26T09:37:40.263Z"
     },
     {
       "store": "Magnolias Deco",
@@ -9658,13 +9646,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/silla-vita-negro-kd37n/",
       "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 99591.7,
-        "changedAt": "2026-12-07T22:26:28.291Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Magnolias Deco",
@@ -10710,29 +10692,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Mesa de Comedor Redonda Simil Calacatta 100cm",
-      "price": 218992.7,
-      "prices": {
-        "efectivo": 175194,
-        "transferencia": 208043,
-        "tarjeta": 218993
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001529122-941e15fdbe6dffb79d17926971200718-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-comedor-redonda-simil-calacatta-100cm-16atn/",
-      "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-10-23T14:04:34.059Z",
-      "priceChange": {
-        "previous": 219990,
-        "current": 218992.7,
-        "changedAt": "2026-12-07T22:26:28.291Z",
-        "variantLabel": null
-      }
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Mesa de Comedor Haya",
       "price": 399990,
       "prices": {
@@ -10882,13 +10841,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-comedor-nordica-120-cm-q8ay6/",
       "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 189990,
-        "current": 189992.4,
-        "changedAt": "2026-12-07T22:26:28.291Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Magnolias Deco",
@@ -10943,6 +10896,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Mesa de Comedor Redonda Simil Calacatta 100cm",
+      "price": 218992.7,
+      "prices": {
+        "efectivo": 175194,
+        "transferencia": 208043,
+        "tarjeta": 218993
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001529122-941e15fdbe6dffb79d17926971200718-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-comedor-redonda-simil-calacatta-100cm-16atn/",
+      "category": "mesas-de-comedor",
+      "firstSeenAt": "2026-10-23T14:04:34.059Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Mesa de Comedor Redonda Simil Calacatta 80cm",
       "price": 139993,
       "prices": {
@@ -10956,13 +10926,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-comedor-redonda-simil-calacatta-80cm-vdnqj/",
       "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-10-23T14:04:34.059Z",
-      "priceChange": {
-        "previous": 139990,
-        "current": 139993,
-        "changedAt": "2026-12-07T22:26:28.291Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-23T14:04:34.059Z"
     },
     {
       "store": "Magnolias Deco",
@@ -11383,23 +11347,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Biblioteca con puertas tailandia",
-      "price": 378990,
-      "prices": {
-        "efectivo": 303192,
-        "transferencia": 360041,
-        "tarjeta": 378990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/img_9468-1-55eacc5317c7c2ec5a17210017498346-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-con-puertas-tailandia/",
-      "category": "bibliotecas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Biblioteca Mini",
       "price": 30990,
       "prices": {
@@ -11532,13 +11479,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-rattan-46cm-1vc5m/",
       "category": "bibliotecas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 99990,
-        "current": 99591.7,
-        "changedAt": "2026-12-07T22:26:28.291Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Magnolias Deco",
@@ -11775,6 +11716,23 @@
       "inStock": false,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/estanteria-irma/",
+      "category": "bibliotecas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Biblioteca con puertas tailandia",
+      "price": 378990,
+      "prices": {
+        "efectivo": 303192,
+        "transferencia": 360041,
+        "tarjeta": 378990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/img_9468-1-55eacc5317c7c2ec5a17210017498346-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-con-puertas-tailandia/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -12125,22 +12083,16 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/zapatero-con-asiento-tapizado-alicia-luuft/",
       "category": "zapateros",
-      "firstSeenAt": "2026-10-26T15:47:57.752Z",
-      "priceChange": {
-        "previous": 109990,
-        "current": 109492.7,
-        "changedAt": "2026-12-07T22:26:28.291Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-10-26T15:47:57.752Z"
     },
     {
       "store": "Magnolias Deco",
       "name": "Organizador de Zapatos 6 niveles 105x34x25",
-      "price": 79990,
+      "price": 69990,
       "prices": {
-        "efectivo": 63992,
-        "transferencia": 75991,
-        "tarjeta": 79990
+        "efectivo": 55992,
+        "transferencia": 66491,
+        "tarjeta": 69990
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20260723_125407-4118ab17fe2a378a9217848268725328-640-0.webp",
@@ -12148,7 +12100,13 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/organizador-de-zapatos-6-niveles-105x34x25-1dphm/",
       "category": "zapateros",
-      "firstSeenAt": "2026-07-24T15:19:39.166Z"
+      "firstSeenAt": "2026-07-24T15:19:39.166Z",
+      "priceChange": {
+        "previous": 79990,
+        "current": 69990,
+        "changedAt": "2026-12-08T21:07:04.632Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Magnolias Deco",
@@ -12233,13 +12191,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/zapatero-plegable-3-niveles-1voxu/",
       "category": "zapateros",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 14990,
-        "current": 14994,
-        "changedAt": "2026-12-07T22:26:28.291Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Magnolias Deco",

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T23:52:08.413Z",
+  "updatedAt": "2026-12-11T02:17:25.235Z",
   "categories": [
     {
       "id": "mesas-de-luz",
@@ -3603,23 +3603,6 @@
       "firstSeenAt": "2026-10-15T09:34:11.608Z"
     },
     {
-      "store": "Manada Almacén",
-      "name": "Mesa ratona Ginger",
-      "price": 119990,
-      "prices": {
-        "efectivo": 119990,
-        "transferencia": 137989,
-        "tarjeta": 137989
-      },
-      "currency": "ARS",
-      "image": "https://d22fxaf9t8d39k.cloudfront.net/a59fff8a8ce0dc73aae29245f7d566cdf4f912187ae6bc686385e02fb85c360e74891.jpeg",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://manadaalmacen.empretienda.com.ar/mesas-ratonas/mesa-ratona-ginger",
-      "category": "mesas-ratonas",
-      "firstSeenAt": "2026-12-05T17:42:17.002Z"
-    },
-    {
       "store": "Raíz Negra",
       "name": "Juego Redondas Microcemento",
       "price": 980000,
@@ -3821,23 +3804,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/perchero-nordico/",
       "category": "percheros",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Repisa J",
-      "price": 30990,
-      "prices": {
-        "efectivo": 24792,
-        "transferencia": 29441,
-        "tarjeta": 30990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001174411-b5a7b49addbaf60ca417701721977924-640-0.webp",
-      "inStock": true,
-      "variantLabel": "90x10x8",
-      "url": "https://www.magnoliasdeco.com.ar/productos/repisa-j/",
-      "category": "percheros",
-      "firstSeenAt": "2026-09-22T12:16:43.510Z"
     },
     {
       "store": "Magnolias Deco",
@@ -4501,6 +4467,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/perchero-praga-organico/",
       "category": "percheros",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Repisa J",
+      "price": 30990,
+      "prices": {
+        "efectivo": 24792,
+        "transferencia": 29441,
+        "tarjeta": 30990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001174411-b5a7b49addbaf60ca417701721977924-640-0.webp",
+      "inStock": false,
+      "variantLabel": "90x10x8",
+      "url": "https://www.magnoliasdeco.com.ar/productos/repisa-j/",
+      "category": "percheros",
+      "firstSeenAt": "2026-09-22T12:16:43.510Z"
     },
     {
       "store": "Magnolias Deco",
@@ -5641,23 +5624,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Rack Java",
-      "price": 484990,
-      "prices": {
-        "efectivo": 387992,
-        "transferencia": 460741,
-        "tarjeta": 484990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001292902-0292124b46999715de17789604892376-1024-1024-6e14f6b1db3171454917791447426197-640-0.webp",
-      "inStock": true,
-      "variantLabel": "Rack Java 160 cm",
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-java-1bkjw/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Rack Leni",
       "price": 353990,
       "prices": {
@@ -6097,6 +6063,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/rack-multifuncion-samara-2gibx/",
       "category": "rack-tv",
       "firstSeenAt": "2026-11-22T16:51:50.682Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack Java",
+      "price": 484990,
+      "prices": {
+        "efectivo": 387992,
+        "transferencia": 460741,
+        "tarjeta": 484990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001292902-0292124b46999715de17789604892376-1024-1024-6e14f6b1db3171454917791447426197-640-0.webp",
+      "inStock": false,
+      "variantLabel": "Rack Java 160 cm",
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-java-1bkjw/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Magnolias Deco",
@@ -9633,6 +9616,40 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Silla Urban Beige",
+      "price": 111990,
+      "prices": {
+        "efectivo": 89592,
+        "transferencia": 106391,
+        "tarjeta": 111990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001235563-94454a8ec2a7b3a0aa17752450916119-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/silla-urban-beige-16g4f/",
+      "category": "sillones",
+      "firstSeenAt": "2026-12-11T02:17:25.235Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Silla Urban Gris",
+      "price": 111990,
+      "prices": {
+        "efectivo": 89592,
+        "transferencia": 106391,
+        "tarjeta": 111990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001235564-9457ccf1e3c449181a17752420394436-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/silla-urban-gris-12an4/",
+      "category": "sillones",
+      "firstSeenAt": "2026-12-11T02:17:25.235Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "SILLA VITA NEGRO",
       "price": 99591.7,
       "prices": {
@@ -11296,23 +11313,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Biblioteca Aconcagua",
-      "price": 201990,
-      "prices": {
-        "efectivo": 161592,
-        "transferencia": 191891,
-        "tarjeta": 201990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20220830_135231-a2bd80d59ee1eba06116618818457804-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-aconcagua/",
-      "category": "bibliotecas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Recibidor Tokio",
       "price": 136990,
       "prices": {
@@ -11718,6 +11718,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/carrito-multiuso-de-bambu-15fe8/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-10-22T14:22:05.972Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Biblioteca Aconcagua",
+      "price": 201990,
+      "prices": {
+        "efectivo": 161592,
+        "transferencia": 191891,
+        "tarjeta": 201990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20220830_135231-a2bd80d59ee1eba06116618818457804-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-aconcagua/",
+      "category": "bibliotecas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Magnolias Deco",

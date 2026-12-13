@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T02:05:37.075Z",
+  "updatedAt": "2026-12-13T00:50:54.756Z",
   "categories": [
     {
       "id": "mesas-de-luz",
@@ -386,23 +386,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Mesa de luz gigi",
-      "price": 171990,
-      "prices": {
-        "efectivo": 137592,
-        "transferencia": 163391,
-        "tarjeta": 171990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-14-feb-2026-03_56_50-p-m-b7924d067c48610b0717710955848970-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-luz-gigi/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Combo mesas de luz flotantes",
       "price": 55990,
       "prices": {
@@ -568,6 +551,23 @@
       "inStock": false,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-luz-alex/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Mesa de luz gigi",
+      "price": 171990,
+      "prices": {
+        "efectivo": 137592,
+        "transferencia": 163391,
+        "tarjeta": 171990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-14-feb-2026-03_56_50-p-m-b7924d067c48610b0717710955848970-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-luz-gigi/",
       "category": "mesas-de-luz",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -1135,13 +1135,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-burgos-1mw2x/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-27T14:33:31.491Z",
-      "priceChange": {
-        "previous": 1300000,
-        "current": 1170000,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-27T14:33:31.491Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -1158,13 +1152,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-segovia-pmojt/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 1029000,
-        "current": 926100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -1181,13 +1169,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-malaga-en-kiri-1m8mr/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-05T17:04:41.947Z",
-      "priceChange": {
-        "previous": 829000,
-        "current": 746100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-05T17:04:41.947Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -1204,13 +1186,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-toledo-80-x-40-x-65/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-06T16:35:21.308Z",
-      "priceChange": {
-        "previous": 529000,
-        "current": 476100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-06T16:35:21.308Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -1227,13 +1203,7 @@
       "variantLabel": "70 X 40 X 64H",
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-malaga-alamo-m51uz/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-07-16T15:23:15.800Z",
-      "priceChange": {
-        "previous": 549000,
-        "current": 494100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": "70 X 40 X 64H"
-      }
+      "firstSeenAt": "2026-07-16T15:23:15.800Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -1250,13 +1220,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-madrid-alamo/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 539000,
-        "current": 485100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -1273,13 +1237,7 @@
       "variantLabel": "50 de ancho x 40 de profundidad x 70 de altura",
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-granada/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-06T16:35:21.308Z",
-      "priceChange": {
-        "previous": 369000,
-        "current": 332100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": "50 de ancho x 40 de profundidad x 70 de altura"
-      }
+      "firstSeenAt": "2026-11-06T16:35:21.308Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -1296,13 +1254,7 @@
       "variantLabel": "50 de ancho x 40 de profundidad x 70 de altura",
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-sevilla/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-06T16:35:21.308Z",
-      "priceChange": {
-        "previous": 359000,
-        "current": 323100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": "50 de ancho x 40 de profundidad x 70 de altura"
-      }
+      "firstSeenAt": "2026-11-06T16:35:21.308Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -1319,13 +1271,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-mara-greige-tirador-redondo-a1u1x/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 769000,
-        "current": 692100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -1342,13 +1288,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-mara-verde-musgo-no-se-envia-al-interior-del-pais-1jn0y/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-20T17:32:21.878Z",
-      "priceChange": {
-        "previous": 769000,
-        "current": 692100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-20T17:32:21.878Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -1365,13 +1305,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-mara-bordo-tirador-redondo-no-se-envia-al-interior-del-pais-5q084/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 769000,
-        "current": 692100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -1763,6 +1697,23 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/estante-ciro-80-cm/",
       "category": "mesas-de-luz",
       "firstSeenAt": "2026-11-20T17:32:21.878Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "JUEGO DE MESAS RATONAS REDONDAS",
+      "price": 199990,
+      "prices": {
+        "efectivo": 159992,
+        "transferencia": 179991,
+        "tarjeta": 199990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-40-91496a6629d549fe6917870688269199-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/juego-de-mesas-ratonas-redondas/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-13T00:50:54.756Z"
     },
     {
       "store": "Buen Puerto",
@@ -2190,23 +2141,6 @@
       "firstSeenAt": "2026-12-07T22:26:28.291Z"
     },
     {
-      "store": "Buen Puerto",
-      "name": "PERCHERO DE PARED 120CM",
-      "price": 48990,
-      "prices": {
-        "efectivo": 39192,
-        "transferencia": 44091,
-        "tarjeta": 48990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-9752f2a42dc063a92917870720682440-640-0.webp",
-      "inStock": true,
-      "variantLabel": "120 CM",
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-120-cm/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-12-07T22:26:28.291Z"
-    },
-    {
       "store": "Raíz Negra",
       "name": "Mesa de Luz Siena",
       "price": 495000,
@@ -2273,23 +2207,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-multifuncion-elara-dirle/",
       "category": "comodas",
       "firstSeenAt": "2026-11-22T16:51:50.682Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack vajillero Numa",
-      "price": 444990,
-      "prices": {
-        "efectivo": 355992,
-        "transferencia": 422741,
-        "tarjeta": 444990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-4-jun-2026-07_25_52-p-m-84ebd7254829a506c417806120444760-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-numa-1i8zt/",
-      "category": "comodas",
-      "firstSeenAt": "2026-09-03T13:14:03.562Z"
     },
     {
       "store": "Magnolias Deco",
@@ -2460,6 +2377,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/aparador-margot-on2jr/",
       "category": "comodas",
       "firstSeenAt": "2026-11-05T17:04:41.947Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack vajillero Numa",
+      "price": 444990,
+      "prices": {
+        "efectivo": 355992,
+        "transferencia": 422741,
+        "tarjeta": 444990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-4-jun-2026-07_25_52-p-m-84ebd7254829a506c417806120444760-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-numa-1i8zt/",
+      "category": "comodas",
+      "firstSeenAt": "2026-09-03T13:14:03.562Z"
     },
     {
       "store": "Magnolias Deco",
@@ -5146,6 +5080,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "JUEGO DE MESAS RATONAS REDONDAS",
+      "price": 199990,
+      "prices": {
+        "efectivo": 159992,
+        "transferencia": 179991,
+        "tarjeta": 199990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-40-91496a6629d549fe6917870688269199-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/juego-de-mesas-ratonas-redondas/",
+      "category": "percheros",
+      "firstSeenAt": "2026-12-13T00:50:54.756Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "MESA ARRIME",
       "price": 74990,
       "prices": {
@@ -5570,23 +5521,6 @@
       "firstSeenAt": "2026-12-07T22:26:28.291Z"
     },
     {
-      "store": "Buen Puerto",
-      "name": "PERCHERO DE PARED 120CM",
-      "price": 48990,
-      "prices": {
-        "efectivo": 39192,
-        "transferencia": 44091,
-        "tarjeta": 48990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-9752f2a42dc063a92917870720682440-640-0.webp",
-      "inStock": true,
-      "variantLabel": "120 CM",
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-120-cm/",
-      "category": "percheros",
-      "firstSeenAt": "2026-12-07T22:26:28.291Z"
-    },
-    {
       "store": "Magnolias Deco",
       "name": "Rack Litoral",
       "price": 329990,
@@ -5911,23 +5845,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Rack vajillero Numa",
-      "price": 444990,
-      "prices": {
-        "efectivo": 355992,
-        "transferencia": 422741,
-        "tarjeta": 444990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-4-jun-2026-07_25_52-p-m-84ebd7254829a506c417806120444760-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-numa-1i8zt/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-09-03T13:14:03.562Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Biblioteca de Fibras 120x70",
       "price": 232990,
       "prices": {
@@ -6059,6 +5976,23 @@
       "inStock": true,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/vajillero-fibras-naturales-100cm/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack Alex",
+      "price": 403990,
+      "prices": {
+        "efectivo": 323192,
+        "transferencia": 383791,
+        "tarjeta": 403990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/img_2135-1-66455979dc5d8eb3a517209978458407-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-alex/",
       "category": "rack-tv",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -6200,6 +6134,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Rack vajillero Numa",
+      "price": 444990,
+      "prices": {
+        "efectivo": 355992,
+        "transferencia": 422741,
+        "tarjeta": 444990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-4-jun-2026-07_25_52-p-m-84ebd7254829a506c417806120444760-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-numa-1i8zt/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-09-03T13:14:03.562Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Aparador Colonial 200cm",
       "price": 585990,
       "prices": {
@@ -6231,23 +6182,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/rack-isabel/",
       "category": "rack-tv",
       "firstSeenAt": "2026-09-13T13:37:17.419Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack Alex",
-      "price": 403990,
-      "prices": {
-        "efectivo": 323192,
-        "transferencia": 383791,
-        "tarjeta": 403990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/img_2135-1-66455979dc5d8eb3a517209978458407-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-alex/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Magnolias Deco",
@@ -7093,6 +7027,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "JUEGO DE MESAS RATONAS REDONDAS",
+      "price": 199990,
+      "prices": {
+        "efectivo": 159992,
+        "transferencia": 179991,
+        "tarjeta": 199990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-40-91496a6629d549fe6917870688269199-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/juego-de-mesas-ratonas-redondas/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-12-13T00:50:54.756Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "MESA ARRIME",
       "price": 74990,
       "prices": {
@@ -7513,23 +7464,6 @@
       "inStock": true,
       "variantLabel": "100 CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-100cm/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-12-07T22:26:28.291Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "PERCHERO DE PARED 120CM",
-      "price": 48990,
-      "prices": {
-        "efectivo": 39192,
-        "transferencia": 44091,
-        "tarjeta": 48990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-9752f2a42dc063a92917870720682440-640-0.webp",
-      "inStock": true,
-      "variantLabel": "120 CM",
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-120-cm/",
       "category": "rack-tv",
       "firstSeenAt": "2026-12-07T22:26:28.291Z"
     },
@@ -8985,6 +8919,23 @@
     },
     {
       "store": "Buen Puerto",
+      "name": "JUEGO DE MESAS RATONAS REDONDAS",
+      "price": 199990,
+      "prices": {
+        "efectivo": 159992,
+        "transferencia": 179991,
+        "tarjeta": 199990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-40-91496a6629d549fe6917870688269199-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/juego-de-mesas-ratonas-redondas/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-12-13T00:50:54.756Z"
+    },
+    {
+      "store": "Buen Puerto",
       "name": "MESA ARRIME",
       "price": 74990,
       "prices": {
@@ -9405,23 +9356,6 @@
       "inStock": true,
       "variantLabel": "100 CM",
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-100cm/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-12-07T22:26:28.291Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "PERCHERO DE PARED 120CM",
-      "price": 48990,
-      "prices": {
-        "efectivo": 39192,
-        "transferencia": 44091,
-        "tarjeta": 48990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-9752f2a42dc063a92917870720682440-640-0.webp",
-      "inStock": true,
-      "variantLabel": "120 CM",
-      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-120-cm/",
       "category": "recibidores-consolas",
       "firstSeenAt": "2026-12-07T22:26:28.291Z"
     },
@@ -10295,13 +10229,7 @@
       "variantLabel": "2.0x0.90",
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-martillo-tussor/",
       "category": "sillones",
-      "firstSeenAt": "2026-11-26T18:48:06.075Z",
-      "priceChange": {
-        "previous": 2259000,
-        "current": 2033100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": "2.0x0.90"
-      }
+      "firstSeenAt": "2026-11-26T18:48:06.075Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -10318,13 +10246,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-cavo-cdg1j/",
       "category": "sillones",
-      "firstSeenAt": "2026-11-03T16:49:16.900Z",
-      "priceChange": {
-        "previous": 3329000,
-        "current": 2996100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-03T16:49:16.900Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -10341,13 +10263,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/camastro-seul/",
       "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 2319000,
-        "current": 2087100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -10364,13 +10280,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-verona/",
       "category": "sillones",
-      "firstSeenAt": "2026-11-26T18:48:06.075Z",
-      "priceChange": {
-        "previous": 2979000,
-        "current": 2681100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-26T18:48:06.075Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -10404,13 +10314,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-en-l-cubo-3-90-x-2-50-entrega-inmediata-1t6yy/",
       "category": "sillones",
-      "firstSeenAt": "2026-11-16T19:14:08.203Z",
-      "priceChange": {
-        "previous": 5189000,
-        "current": 4670100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-11-16T19:14:08.203Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -10427,13 +10331,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-mundial-14tt4/",
       "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 2269000,
-        "current": 2042100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -10450,13 +10348,7 @@
       "variantLabel": "2,0x90",
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-martillo-lino/",
       "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 2559000,
-        "current": 2303100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": "2,0x90"
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -10473,13 +10365,7 @@
       "variantLabel": "2.0 de ancho x 0.90 de prof",
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-cubo-con-funda-off-white/",
       "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 2269000,
-        "current": 2042100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": "2.0 de ancho x 0.90 de prof"
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -10496,13 +10382,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-en-l-cubo-3-40-x-2-00-entrega-inmediata-155d0/",
       "category": "sillones",
-      "firstSeenAt": "2026-09-25T14:26:06.891Z",
-      "priceChange": {
-        "previous": 4749000,
-        "current": 4274100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-09-25T14:26:06.891Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -10519,13 +10399,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-circular/",
       "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 5789000,
-        "current": 5210100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Sol Palou Deco",
@@ -10542,13 +10416,7 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-trento-88t8w/",
       "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z",
-      "priceChange": {
-        "previous": 4449000,
-        "current": 4004100,
-        "changedAt": "2026-12-12T02:05:37.075Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Raíz Negra",
@@ -10841,6 +10709,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Mesa de Comedor Redonda Simil Calacatta 100cm",
+      "price": 218992.7,
+      "prices": {
+        "efectivo": 175194,
+        "transferencia": 208043,
+        "tarjeta": 218993
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001529122-941e15fdbe6dffb79d17926971200718-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-comedor-redonda-simil-calacatta-100cm-16atn/",
+      "category": "mesas-de-comedor",
+      "firstSeenAt": "2026-10-23T14:04:34.059Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Mesa de Comedor Haya",
       "price": 399990,
       "prices": {
@@ -11042,23 +10927,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-maycol1/",
       "category": "mesas-de-comedor",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Mesa de Comedor Redonda Simil Calacatta 100cm",
-      "price": 218992.7,
-      "prices": {
-        "efectivo": 175194,
-        "transferencia": 208043,
-        "tarjeta": 218993
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001529122-941e15fdbe6dffb79d17926971200718-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-comedor-redonda-simil-calacatta-100cm-16atn/",
-      "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-10-23T14:04:34.059Z"
     },
     {
       "store": "Magnolias Deco",
@@ -11440,6 +11308,23 @@
       "inStock": true,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-de-fibras-120x70-1c2f2/",
+      "category": "bibliotecas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Biblioteca Aconcagua",
+      "price": 201990,
+      "prices": {
+        "efectivo": 161592,
+        "transferencia": 191891,
+        "tarjeta": 201990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20220830_135231-a2bd80d59ee1eba06116618818457804-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-aconcagua/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -11833,23 +11718,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/carrito-multiuso-de-bambu-15fe8/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-10-22T14:22:05.972Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Biblioteca Aconcagua",
-      "price": 201990,
-      "prices": {
-        "efectivo": 161592,
-        "transferencia": 191891,
-        "tarjeta": 201990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20220830_135231-a2bd80d59ee1eba06116618818457804-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-aconcagua/",
-      "category": "bibliotecas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Magnolias Deco",
@@ -12564,6 +12432,23 @@
       "url": "https://chulamuebles.com/productos/espejo-rainbow/",
       "category": "espejos",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Manada Almacén",
+      "name": "Espejo Mandala",
+      "price": 99990,
+      "prices": {
+        "efectivo": 99990,
+        "transferencia": 114988,
+        "tarjeta": 114988
+      },
+      "currency": "ARS",
+      "image": "https://d22fxaf9t8d39k.cloudfront.net/14998fefd2fb78e4ac080591df2d8c737e2e2880a075522c085aab4cfe9e015474891.jpg",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://manadaalmacen.empretienda.com.ar/espejos/espejo-mandala",
+      "category": "espejos",
+      "firstSeenAt": "2026-12-13T00:50:54.756Z"
     },
     {
       "store": "Manada Almacén",

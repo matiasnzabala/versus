@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T00:26:37.888Z",
+  "updatedAt": "2026-12-15T06:01:21.064Z",
   "categories": [
     {
       "id": "mesas-de-luz",
@@ -403,6 +403,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Mesa de luz alaska",
+      "price": 147990,
+      "prices": {
+        "efectivo": 118392,
+        "transferencia": 140591,
+        "tarjeta": 147990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1000576350-c8f2c3cdcc64b0833017256701106560-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-luz-alaska/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Mesa de arrime serena",
       "price": 100990,
       "prices": {
@@ -556,23 +573,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Mesa de luz alaska",
-      "price": 147990,
-      "prices": {
-        "efectivo": 118392,
-        "transferencia": 140591,
-        "tarjeta": 147990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1000576350-c8f2c3cdcc64b0833017256701106560-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-luz-alaska/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Mesa de luz/estante media esfera",
       "price": 34990,
       "prices": {
@@ -604,6 +604,198 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-luz-belgica/",
       "category": "mesas-de-luz",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de luz Baby Varillada",
+      "price": 99875,
+      "prices": {
+        "efectivo": 79900,
+        "transferencia": 99875
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-26-124252-b3352464f4b10f1b8e17641717829685-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-baby-varillada/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de Luz Rain",
+      "price": 112375,
+      "prices": {
+        "efectivo": 89900,
+        "transferencia": 112375
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-26-123101-11c5ce9ab7c03a7d4c17641710700278-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-rain/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de Luz Baby",
+      "price": 98750,
+      "prices": {
+        "efectivo": 79000,
+        "transferencia": 98750
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-26-123722-ffceb18ae6136fa47f17641714533854-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-baby/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de luz Teen",
+      "price": 99875,
+      "prices": {
+        "efectivo": 79900,
+        "transferencia": 99875
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-26-124737-b11285a99c47fa3f5d17641720657446-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-teen/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de luz Flotante",
+      "price": 73750,
+      "prices": {
+        "efectivo": 59000,
+        "transferencia": 73750
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-26-151441-0ccf19d4e4ea86dfab17641808981483-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-flotante-a/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de luz Clasica sin estante",
+      "price": 112375,
+      "prices": {
+        "efectivo": 89900,
+        "transferencia": 112375
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-26-145550-8d269032daf1513bce17641797576507-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-clasica-sin-estante/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de luz Clasica con estante",
+      "price": 123750,
+      "prices": {
+        "efectivo": 99000,
+        "transferencia": 123750
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-27-125552-d345cd2ee3957ec1df17642589681687-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-clasica-con-estante/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de luz con Guías Telescopicas",
+      "price": 161250,
+      "prices": {
+        "efectivo": 129000,
+        "transferencia": 161250
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-27-131402-c85a3b86e6771a207c17642600449267-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-con-guias-telescopicas/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de luz Santi",
+      "price": 211250,
+      "prices": {
+        "efectivo": 169000,
+        "transferencia": 211250
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-27-134912-b5ea17f0aee54f8c8417642621651369-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-santi/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de Luz Varillada",
+      "price": 198750,
+      "prices": {
+        "efectivo": 159000,
+        "transferencia": 198750
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-27-140217-b2c63b42a1a2e553a817642629426806-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-varillada/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de luz XXL",
+      "price": 236250,
+      "prices": {
+        "efectivo": 189000,
+        "transferencia": 236250
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-27-140755-c0f7fb5ec4e8d8575217642632784406-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-xxl/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Chula Muebles",
+      "name": "Mesa de luz Agus",
+      "price": 136250,
+      "prices": {
+        "efectivo": 109000,
+        "transferencia": 136250
+      },
+      "currency": "ARS",
+      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-29-161321-cd2565abf4bfbe28cf17644436039136-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://chulamuebles.com/productos/mesa-de-luz-agus/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
     },
     {
       "store": "Manada Almacén",
@@ -735,7 +927,7 @@
       },
       "currency": "ARS",
       "image": "https://d22fxaf9t8d39k.cloudfront.net/a63bfe11d4fc4dee4dba04baae666eae2d95a7e24814f6faee34b4f55ddde92974891.jpg",
-      "inStock": false,
+      "inStock": true,
       "variantLabel": null,
       "url": "https://manadaalmacen.empretienda.com.ar/mesas-de-luz/mesa-auxiliar-cordelia",
       "category": "mesas-de-luz",
@@ -931,11 +1123,11 @@
     {
       "store": "Sol Palou Deco",
       "name": "Mesa de Luz Burgos",
-      "price": 1170000,
+      "price": 1300000,
       "prices": {
-        "efectivo": 1170000,
-        "transferencia": 1053000,
-        "tarjeta": 1170000
+        "efectivo": 1300000,
+        "transferencia": 1170000,
+        "tarjeta": 1300000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/img_1639-aff87f0664cecd5bf417957818540907-640-0.webp",
@@ -943,16 +1135,22 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-burgos-1mw2x/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-09-27T14:33:31.491Z"
+      "firstSeenAt": "2026-09-27T14:33:31.491Z",
+      "priceChange": {
+        "previous": 1170000,
+        "current": 1300000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Mesa de luz Segovia",
-      "price": 926100,
+      "price": 1029000,
       "prices": {
-        "efectivo": 926100,
-        "transferencia": 833490,
-        "tarjeta": 926100
+        "efectivo": 1029000,
+        "transferencia": 926100,
+        "tarjeta": 1029000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/d694375e-7a01-4ab3-b6ba-6a951ce47c70-09c706d03431a4d50f17920797260388-640-0.webp",
@@ -960,16 +1158,22 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-segovia-pmojt/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+      "firstSeenAt": "2026-07-11T11:44:20.169Z",
+      "priceChange": {
+        "previous": 926100,
+        "current": 1029000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Mesa de Luz Malaga en Kiri",
-      "price": 746100,
+      "price": 829000,
       "prices": {
-        "efectivo": 746100,
-        "transferencia": 671490,
-        "tarjeta": 746100
+        "efectivo": 829000,
+        "transferencia": 746100,
+        "tarjeta": 829000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/3a81a26a-3e85-4f7b-9915-ff19997ceec2-c15e7fa8e5bb8580c717896642980883-640-0.webp",
@@ -977,16 +1181,22 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-malaga-en-kiri-1m8mr/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-05T17:04:41.947Z"
+      "firstSeenAt": "2026-11-05T17:04:41.947Z",
+      "priceChange": {
+        "previous": 746100,
+        "current": 829000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Mesa de Luz Toledo Alamo",
-      "price": 476100,
+      "price": 529000,
       "prices": {
-        "efectivo": 476100,
-        "transferencia": 428490,
-        "tarjeta": 476100
+        "efectivo": 529000,
+        "transferencia": 476100,
+        "tarjeta": 529000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/da11da1f-6465-4d7f-a9e6-236f30853d60-2d496db529604fe75517930303329953-640-0.webp",
@@ -994,16 +1204,22 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-toledo-80-x-40-x-65/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-06T16:35:21.308Z"
+      "firstSeenAt": "2026-11-06T16:35:21.308Z",
+      "priceChange": {
+        "previous": 476100,
+        "current": 529000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Mesa de Luz Marbella - Alamo -",
-      "price": 494100,
+      "price": 549000,
       "prices": {
-        "efectivo": 494100,
-        "transferencia": 444690,
-        "tarjeta": 494100
+        "efectivo": 549000,
+        "transferencia": 494100,
+        "tarjeta": 549000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/foto-4-3-26-14-21-48-a58a27dca05f68fab617727140710727-640-0.webp",
@@ -1011,16 +1227,22 @@
       "variantLabel": "70 X 40 X 64H",
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-malaga-alamo-m51uz/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-07-16T15:23:15.800Z"
+      "firstSeenAt": "2026-07-16T15:23:15.800Z",
+      "priceChange": {
+        "previous": 494100,
+        "current": 549000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": "70 X 40 X 64H"
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Mesa de Luz Madrid - Alamo",
-      "price": 485100,
+      "price": 539000,
       "prices": {
-        "efectivo": 485100,
-        "transferencia": 436590,
-        "tarjeta": 485100
+        "efectivo": 539000,
+        "transferencia": 485100,
+        "tarjeta": 539000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/foto-11-6-25-16-05-24-d3662cae5620cf014817497463706324-640-0.webp",
@@ -1028,16 +1250,22 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-madrid-alamo/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+      "firstSeenAt": "2026-07-11T11:44:20.169Z",
+      "priceChange": {
+        "previous": 485100,
+        "current": 539000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Mesa de Luz Granada",
-      "price": 332100,
+      "price": 369000,
       "prices": {
-        "efectivo": 332100,
-        "transferencia": 298890,
-        "tarjeta": 332100
+        "efectivo": 369000,
+        "transferencia": 332100,
+        "tarjeta": 369000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/foto-10-4-26-16-07-11-30-e401de38e6a631694f17761834026372-640-0.webp",
@@ -1045,16 +1273,22 @@
       "variantLabel": "50 de ancho x 40 de profundidad x 70 de altura",
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-granada/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-06T16:35:21.308Z"
+      "firstSeenAt": "2026-11-06T16:35:21.308Z",
+      "priceChange": {
+        "previous": 332100,
+        "current": 369000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": "50 de ancho x 40 de profundidad x 70 de altura"
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Mesa de Luz Sevilla",
-      "price": 323100,
+      "price": 359000,
       "prices": {
-        "efectivo": 323100,
-        "transferencia": 290790,
-        "tarjeta": 323100
+        "efectivo": 359000,
+        "transferencia": 323100,
+        "tarjeta": 359000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/34ae83ea-a654-4502-8ce6-ffb6c2925478-b1442e2fa0077f2a6417865437775377-640-0.webp",
@@ -1062,16 +1296,22 @@
       "variantLabel": "50 de ancho x 40 de profundidad x 70 de altura",
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-sevilla/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-06T16:35:21.308Z"
+      "firstSeenAt": "2026-11-06T16:35:21.308Z",
+      "priceChange": {
+        "previous": 323100,
+        "current": 359000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": "50 de ancho x 40 de profundidad x 70 de altura"
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Mesa de luz Mara - Greige tirador redondo | No se envía al interior del pais",
-      "price": 692100,
+      "price": 769000,
       "prices": {
-        "efectivo": 692100,
-        "transferencia": 622890,
-        "tarjeta": 692100
+        "efectivo": 769000,
+        "transferencia": 692100,
+        "tarjeta": 769000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/foto-3-12-25-17-32-23-963249453485af3bd317653700527529-640-0.webp",
@@ -1079,16 +1319,22 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-mara-greige-tirador-redondo-a1u1x/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+      "firstSeenAt": "2026-07-11T11:44:20.169Z",
+      "priceChange": {
+        "previous": 692100,
+        "current": 769000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Mesa de Luz Mara - Verde musgo | No se envía al interior del pais",
-      "price": 692100,
+      "price": 769000,
       "prices": {
-        "efectivo": 692100,
-        "transferencia": 622890,
-        "tarjeta": 692100
+        "efectivo": 769000,
+        "transferencia": 692100,
+        "tarjeta": 769000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/mesa-verde-entre-cabeceros-rayados-1-84e65ae51a83e6f6a617951008881514-640-0.webp",
@@ -1096,16 +1342,22 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-mara-verde-musgo-no-se-envia-al-interior-del-pais-1jn0y/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-11-20T17:32:21.878Z"
+      "firstSeenAt": "2026-11-20T17:32:21.878Z",
+      "priceChange": {
+        "previous": 692100,
+        "current": 769000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Mesa de luz Mara - Bordo tirador redondo | No se envía al interior del pais",
-      "price": 692100,
+      "price": 769000,
       "prices": {
-        "efectivo": 692100,
-        "transferencia": 622890,
-        "tarjeta": 692100
+        "efectivo": 769000,
+        "transferencia": 692100,
+        "tarjeta": 769000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/foto-29-4-26-16-14-47-58-58e0d28561d9688c5417779874247245-640-0.webp",
@@ -1113,16 +1365,22 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-mara-bordo-tirador-redondo-no-se-envia-al-interior-del-pais-5q084/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+      "firstSeenAt": "2026-07-11T11:44:20.169Z",
+      "priceChange": {
+        "previous": 692100,
+        "current": 769000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Mesa de luz Mara - Terracota tirador redondo | No se envía al interior del pais",
-      "price": 692100,
+      "price": 769000,
       "prices": {
-        "efectivo": 692100,
-        "transferencia": 622890,
-        "tarjeta": 692100
+        "efectivo": 769000,
+        "transferencia": 692100,
+        "tarjeta": 769000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/391e5673-9035-4a12-be5b-48c36dc3267f-0dd85420cf058df6ba17823979537269-640-0.webp",
@@ -1130,7 +1388,13 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/mesa-de-luz-mara-terracota-laqueada-no-se-envia-al-interior-del-pais-1pb1b/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-12-12T02:05:37.075Z"
+      "firstSeenAt": "2026-12-12T02:05:37.075Z",
+      "priceChange": {
+        "previous": 692100,
+        "current": 769000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Buen Puerto",
@@ -1250,23 +1514,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca-120cm/",
       "category": "mesas-de-luz",
       "firstSeenAt": "2026-09-25T14:26:06.891Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "BIBLIOTECA LUCCA 80CM",
-      "price": 179990,
-      "prices": {
-        "efectivo": 143992,
-        "transferencia": 161991,
-        "tarjeta": 179990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/img_3618-a29f373fde71e029ae17888740683557-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-12-14T00:26:37.888Z"
     },
     {
       "store": "Buen Puerto",
@@ -1525,23 +1772,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "JUEGO DE MESAS RATONAS REDONDAS",
-      "price": 199990,
-      "prices": {
-        "efectivo": 159992,
-        "transferencia": 179991,
-        "tarjeta": 199990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-40-91496a6629d549fe6917870688269199-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/juego-de-mesas-ratonas-redondas/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-12-13T00:50:54.756Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "MESA ARRIME",
       "price": 74990,
       "prices": {
@@ -1556,23 +1786,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime/",
       "category": "mesas-de-luz",
       "firstSeenAt": "2026-09-11T11:34:59.908Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "MESA ARRIME REDONDA",
-      "price": 129990,
-      "prices": {
-        "efectivo": 103992,
-        "transferencia": 116991,
-        "tarjeta": 129990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-43-9c853ab08c0281b14917870688926468-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime-redonda/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-12-14T00:26:37.888Z"
     },
     {
       "store": "Buen Puerto",
@@ -1949,6 +2162,57 @@
       "firstSeenAt": "2026-12-04T17:42:19.248Z"
     },
     {
+      "store": "Buen Puerto",
+      "name": "PERCHERO BOTONES",
+      "price": 24990,
+      "prices": {
+        "efectivo": 19992,
+        "transferencia": 22491,
+        "tarjeta": 24990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t124211-304-a14e9055818f6c3a7e17867221480220-640-0.webp",
+      "inStock": true,
+      "variantLabel": "50X8CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO DE PARED 100CM",
+      "price": 46990,
+      "prices": {
+        "efectivo": 37592,
+        "transferencia": 42291,
+        "tarjeta": 46990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-4ef74449b02d2f20dd17870720499495-640-0.webp",
+      "inStock": true,
+      "variantLabel": "100 CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-100cm/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO DE PARED 120CM",
+      "price": 48990,
+      "prices": {
+        "efectivo": 39192,
+        "transferencia": 44091,
+        "tarjeta": 48990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-9752f2a42dc063a92917870720682440-640-0.webp",
+      "inStock": true,
+      "variantLabel": "120 CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-120-cm/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
       "store": "Raíz Negra",
       "name": "Mesa de Luz Siena",
       "price": 495000,
@@ -2015,6 +2279,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-multifuncion-elara-dirle/",
       "category": "comodas",
       "firstSeenAt": "2026-11-22T16:51:50.682Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack vajillero Numa",
+      "price": 444990,
+      "prices": {
+        "efectivo": 355992,
+        "transferencia": 422741,
+        "tarjeta": 444990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-4-jun-2026-07_25_52-p-m-84ebd7254829a506c417806120444760-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-numa-1i8zt/",
+      "category": "comodas",
+      "firstSeenAt": "2026-09-03T13:14:03.562Z"
     },
     {
       "store": "Magnolias Deco",
@@ -2168,23 +2449,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/aparador-margot-on2jr/",
       "category": "comodas",
       "firstSeenAt": "2026-11-05T17:04:41.947Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack vajillero Numa",
-      "price": 444990,
-      "prices": {
-        "efectivo": 355992,
-        "transferencia": 422741,
-        "tarjeta": 444990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-4-jun-2026-07_25_52-p-m-84ebd7254829a506c417806120444760-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-numa-1i8zt/",
-      "category": "comodas",
-      "firstSeenAt": "2026-09-03T13:14:03.562Z"
     },
     {
       "store": "Magnolias Deco",
@@ -4633,23 +4897,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "BIBLIOTECA LUCCA 80CM",
-      "price": 179990,
-      "prices": {
-        "efectivo": 143992,
-        "transferencia": 161991,
-        "tarjeta": 179990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/img_3618-a29f373fde71e029ae17888740683557-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca/",
-      "category": "percheros",
-      "firstSeenAt": "2026-12-14T00:26:37.888Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "BIBLIOTECA VERONA",
       "price": 199990,
       "prices": {
@@ -4905,23 +5152,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "JUEGO DE MESAS RATONAS REDONDAS",
-      "price": 199990,
-      "prices": {
-        "efectivo": 159992,
-        "transferencia": 179991,
-        "tarjeta": 199990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-40-91496a6629d549fe6917870688269199-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/juego-de-mesas-ratonas-redondas/",
-      "category": "percheros",
-      "firstSeenAt": "2026-12-13T00:50:54.756Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "MESA ARRIME",
       "price": 74990,
       "prices": {
@@ -4936,23 +5166,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime/",
       "category": "percheros",
       "firstSeenAt": "2026-09-11T11:34:59.908Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "MESA ARRIME REDONDA",
-      "price": 129990,
-      "prices": {
-        "efectivo": 103992,
-        "transferencia": 116991,
-        "tarjeta": 129990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-43-9c853ab08c0281b14917870688926468-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime-redonda/",
-      "category": "percheros",
-      "firstSeenAt": "2026-12-14T00:26:37.888Z"
     },
     {
       "store": "Buen Puerto",
@@ -5329,6 +5542,57 @@
       "firstSeenAt": "2026-12-04T17:42:19.248Z"
     },
     {
+      "store": "Buen Puerto",
+      "name": "PERCHERO BOTONES",
+      "price": 24990,
+      "prices": {
+        "efectivo": 19992,
+        "transferencia": 22491,
+        "tarjeta": 24990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t124211-304-a14e9055818f6c3a7e17867221480220-640-0.webp",
+      "inStock": true,
+      "variantLabel": "50X8CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
+      "category": "percheros",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO DE PARED 100CM",
+      "price": 46990,
+      "prices": {
+        "efectivo": 37592,
+        "transferencia": 42291,
+        "tarjeta": 46990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-4ef74449b02d2f20dd17870720499495-640-0.webp",
+      "inStock": true,
+      "variantLabel": "100 CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-100cm/",
+      "category": "percheros",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO DE PARED 120CM",
+      "price": 48990,
+      "prices": {
+        "efectivo": 39192,
+        "transferencia": 44091,
+        "tarjeta": 48990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/ac30fee0-3ae0-48bc-85d1-a2bf0654f1bb-1be52c7e5eecad645617780142764915-640-0-9752f2a42dc063a92917870720682440-640-0.webp",
+      "inStock": true,
+      "variantLabel": "120 CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-de-pared-120-cm/",
+      "category": "percheros",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
       "store": "Magnolias Deco",
       "name": "Rack Litoral",
       "price": 329990,
@@ -5483,23 +5747,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Rack Futura",
-      "price": 464990,
-      "prices": {
-        "efectivo": 371992,
-        "transferencia": 441741,
-        "tarjeta": 464990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001527905-264a94bb35604713d117926336103054-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-futura-tnmyp/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Vajillero Rack Fibras naturales - 180cm",
       "price": 469990,
       "prices": {
@@ -5631,6 +5878,23 @@
       "inStock": true,
       "variantLabel": "Rack Atlas 160cm",
       "url": "https://www.magnoliasdeco.com.ar/productos/rack-atlas-160cm-avoap/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-09-03T13:14:03.562Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack vajillero Numa",
+      "price": 444990,
+      "prices": {
+        "efectivo": 355992,
+        "transferencia": 422741,
+        "tarjeta": 444990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-4-jun-2026-07_25_52-p-m-84ebd7254829a506c417806120444760-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-numa-1i8zt/",
       "category": "rack-tv",
       "firstSeenAt": "2026-09-03T13:14:03.562Z"
     },
@@ -5874,6 +6138,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Rack Futura",
+      "price": 464990,
+      "prices": {
+        "efectivo": 371992,
+        "transferencia": 441741,
+        "tarjeta": 464990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001527905-264a94bb35604713d117926336103054-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-futura-tnmyp/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Vajillero Portal 80cm",
       "price": 333990,
       "prices": {
@@ -5939,23 +6220,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-cronos-200cm-1w3da/",
       "category": "rack-tv",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack vajillero Numa",
-      "price": 444990,
-      "prices": {
-        "efectivo": 355992,
-        "transferencia": 422741,
-        "tarjeta": 444990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-4-jun-2026-07_25_52-p-m-84ebd7254829a506c417806120444760-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-numa-1i8zt/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-09-03T13:14:03.562Z"
     },
     {
       "store": "Magnolias Deco",
@@ -6436,7 +6700,7 @@
       },
       "currency": "ARS",
       "image": "https://d22fxaf9t8d39k.cloudfront.net/87f8b0ec182ee27b536062bdbb3ab5fc0a9707d700ac281ad2c2aa0247178ec374891.jpg",
-      "inStock": true,
+      "inStock": false,
       "variantLabel": null,
       "url": "https://manadaalmacen.empretienda.com.ar/rack-tv/rack-messi-puertas-corredizas",
       "category": "rack-tv",
@@ -6589,7 +6853,7 @@
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/img_3618-a29f373fde71e029ae17888740683557-640-0.webp",
-      "inStock": true,
+      "inStock": false,
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca/",
       "category": "rack-tv",
@@ -6852,23 +7116,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "JUEGO DE MESAS RATONAS REDONDAS",
-      "price": 199990,
-      "prices": {
-        "efectivo": 159992,
-        "transferencia": 179991,
-        "tarjeta": 199990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-40-91496a6629d549fe6917870688269199-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/juego-de-mesas-ratonas-redondas/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-12-13T00:50:54.756Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "MESA ARRIME",
       "price": 74990,
       "prices": {
@@ -6895,7 +7142,7 @@
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-43-9c853ab08c0281b14917870688926468-640-0.webp",
-      "inStock": true,
+      "inStock": false,
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime-redonda/",
       "category": "rack-tv",
@@ -7276,6 +7523,23 @@
       "firstSeenAt": "2026-12-04T17:42:19.248Z"
     },
     {
+      "store": "Buen Puerto",
+      "name": "PERCHERO BOTONES",
+      "price": 24990,
+      "prices": {
+        "efectivo": 19992,
+        "transferencia": 22491,
+        "tarjeta": 24990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-14t124211-304-a14e9055818f6c3a7e17867221480220-640-0.webp",
+      "inStock": true,
+      "variantLabel": "50X8CM",
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-botones/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
+    },
+    {
       "store": "Raíz Negra",
       "name": "Benevento - Peteribi natural",
       "price": 1200000,
@@ -7512,23 +7776,6 @@
       "url": "https://www.raiznegra.com/products/stock-newport",
       "category": "rack-tv",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Recibidor Vigo",
-      "price": 189990,
-      "prices": {
-        "efectivo": 151992,
-        "transferencia": 180491,
-        "tarjeta": 189990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/consola-nardica-con-foto-costera-1-a96c8fc4893a3011d517953590576122-640-0.webp",
-      "inStock": true,
-      "variantLabel": "100",
-      "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-vigo-1esr8/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-22T16:51:50.682Z"
     },
     {
       "store": "Magnolias Deco",
@@ -7818,6 +8065,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-c-perchero-aconcagua/",
       "category": "recibidores-consolas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Recibidor Vigo",
+      "price": 189990,
+      "prices": {
+        "efectivo": 151992,
+        "transferencia": 180491,
+        "tarjeta": 189990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/consola-nardica-con-foto-costera-1-a96c8fc4893a3011d517953590576122-640-0.webp",
+      "inStock": false,
+      "variantLabel": "100",
+      "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-vigo-1esr8/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-11-22T16:51:50.682Z"
     },
     {
       "store": "Magnolias Deco",
@@ -8481,7 +8745,7 @@
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/img_3618-a29f373fde71e029ae17888740683557-640-0.webp",
-      "inStock": true,
+      "inStock": false,
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-lucca/",
       "category": "recibidores-consolas",
@@ -8753,7 +9017,7 @@
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-40-91496a6629d549fe6917870688269199-640-0.webp",
-      "inStock": true,
+      "inStock": false,
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/juego-de-mesas-ratonas-redondas/",
       "category": "recibidores-consolas",
@@ -8787,7 +9051,7 @@
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-43-9c853ab08c0281b14917870688926468-640-0.webp",
-      "inStock": true,
+      "inStock": false,
       "variantLabel": null,
       "url": "https://www.buenpuertodesign.com.ar/productos/mesa-arrime-redonda/",
       "category": "recibidores-consolas",
@@ -10025,11 +10289,11 @@
     {
       "store": "Sol Palou Deco",
       "name": "Sillon Martillo - Tussor",
-      "price": 2033100,
+      "price": 2259000,
       "prices": {
-        "efectivo": 2033100,
-        "transferencia": 1829790,
-        "tarjeta": 2033100
+        "efectivo": 2259000,
+        "transferencia": 2033100,
+        "tarjeta": 2259000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/06ea9b7c-80f2-4588-b99e-1c2b88d85ed0-be0f80d913a5e1dc7517957002034420-640-0.webp",
@@ -10037,33 +10301,22 @@
       "variantLabel": "2.0x0.90",
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-martillo-tussor/",
       "category": "sillones",
-      "firstSeenAt": "2026-11-26T18:48:06.075Z"
-    },
-    {
-      "store": "Sol Palou Deco",
-      "name": "Sillon Cavo",
-      "price": 2996100,
-      "prices": {
-        "efectivo": 2996100,
-        "transferencia": 2696490,
-        "tarjeta": 2996100
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/313dbab9-9d03-4c6a-8f50-a5ad64aba60d-4a3dcf627b43b9d86b17939750714631-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.solpaloudeco.com.ar/productos/sillon-cavo-cdg1j/",
-      "category": "sillones",
-      "firstSeenAt": "2026-11-03T16:49:16.900Z"
+      "firstSeenAt": "2026-11-26T18:48:06.075Z",
+      "priceChange": {
+        "previous": 2033100,
+        "current": 2259000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": "2.0x0.90"
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Camastro Seul",
-      "price": 2087100,
+      "price": 2319000,
       "prices": {
-        "efectivo": 2087100,
-        "transferencia": 1878390,
-        "tarjeta": 2087100
+        "efectivo": 2319000,
+        "transferencia": 2087100,
+        "tarjeta": 2319000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/370d1257-98fd-4731-b89d-95621998025e-1090cb2916e82d244317961294966438-640-0.webp",
@@ -10071,16 +10324,22 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/camastro-seul/",
       "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+      "firstSeenAt": "2026-07-11T11:44:20.169Z",
+      "priceChange": {
+        "previous": 2087100,
+        "current": 2319000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Sillon Verona",
-      "price": 2681100,
+      "price": 2979000,
       "prices": {
-        "efectivo": 2681100,
-        "transferencia": 2412990,
-        "tarjeta": 2681100
+        "efectivo": 2979000,
+        "transferencia": 2681100,
+        "tarjeta": 2979000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/22fca706-407a-4bb8-864f-dc7d01430c91-941de04016efcf903a17963896815328-640-0.webp",
@@ -10088,7 +10347,13 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-verona/",
       "category": "sillones",
-      "firstSeenAt": "2026-11-26T18:48:06.075Z"
+      "firstSeenAt": "2026-11-26T18:48:06.075Z",
+      "priceChange": {
+        "previous": 2681100,
+        "current": 2979000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
@@ -10110,11 +10375,11 @@
     {
       "store": "Sol Palou Deco",
       "name": "Sillon en L Cubo - 3.90 x 2.50",
-      "price": 4670100,
+      "price": 5189000,
       "prices": {
-        "efectivo": 4670100,
-        "transferencia": 4203090,
-        "tarjeta": 4670100
+        "efectivo": 5189000,
+        "transferencia": 4670100,
+        "tarjeta": 5189000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/foto-7-5-25-15-25-13-db160a51b226107a4917467134311825-1024-1024-c93b86e88301360f4b17894119143654-640-0.webp",
@@ -10122,16 +10387,22 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-en-l-cubo-3-90-x-2-50-entrega-inmediata-1t6yy/",
       "category": "sillones",
-      "firstSeenAt": "2026-11-16T19:14:08.203Z"
+      "firstSeenAt": "2026-11-16T19:14:08.203Z",
+      "priceChange": {
+        "previous": 4670100,
+        "current": 5189000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Sillon Relax",
-      "price": 2042100,
+      "price": 2269000,
       "prices": {
-        "efectivo": 2042100,
-        "transferencia": 1837890,
-        "tarjeta": 2042100
+        "efectivo": 2269000,
+        "transferencia": 2042100,
+        "tarjeta": 2269000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/foto-25-3-26-14-48-17-30-bf496e953465ea3bd417795454149342-640-0.webp",
@@ -10139,16 +10410,22 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-mundial-14tt4/",
       "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+      "firstSeenAt": "2026-07-11T11:44:20.169Z",
+      "priceChange": {
+        "previous": 2042100,
+        "current": 2269000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Sillon Martillo - Lino",
-      "price": 2303100,
+      "price": 2559000,
       "prices": {
-        "efectivo": 2303100,
-        "transferencia": 2072790,
-        "tarjeta": 2303100
+        "efectivo": 2559000,
+        "transferencia": 2303100,
+        "tarjeta": 2559000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/sala-calida-con-mesas-de-madera-7cdea69a9657d1322417957007581068-640-0.webp",
@@ -10156,16 +10433,22 @@
       "variantLabel": "2,0x90",
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-martillo-lino/",
       "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+      "firstSeenAt": "2026-07-11T11:44:20.169Z",
+      "priceChange": {
+        "previous": 2303100,
+        "current": 2559000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": "2,0x90"
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Sillon Cubo con Funda off White",
-      "price": 2042100,
+      "price": 2269000,
       "prices": {
-        "efectivo": 2042100,
-        "transferencia": 1837890,
-        "tarjeta": 2042100
+        "efectivo": 2269000,
+        "transferencia": 2042100,
+        "tarjeta": 2269000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/imagen-de-whatsapp-2024-09-24-a-las-15-47-22_3c7b028c-856cb67bf73d2d78b117272053485167-640-0.webp",
@@ -10173,16 +10456,22 @@
       "variantLabel": "2.0 de ancho x 0.90 de prof",
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-cubo-con-funda-off-white/",
       "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+      "firstSeenAt": "2026-07-11T11:44:20.169Z",
+      "priceChange": {
+        "previous": 2042100,
+        "current": 2269000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": "2.0 de ancho x 0.90 de prof"
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Sillon en L Cubo - 3.40 x 2.00",
-      "price": 4274100,
+      "price": 4749000,
       "prices": {
-        "efectivo": 4274100,
-        "transferencia": 3846690,
-        "tarjeta": 4274100
+        "efectivo": 4749000,
+        "transferencia": 4274100,
+        "tarjeta": 4749000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/chatgpt-image-25-sept-2026-09_05_56-a-m-b68bac4fc406092ca717903380204862-640-0.webp",
@@ -10190,16 +10479,22 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-en-l-cubo-3-40-x-2-00-entrega-inmediata-155d0/",
       "category": "sillones",
-      "firstSeenAt": "2026-09-25T14:26:06.891Z"
+      "firstSeenAt": "2026-09-25T14:26:06.891Z",
+      "priceChange": {
+        "previous": 4274100,
+        "current": 4749000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Sillon Circular",
-      "price": 5210100,
+      "price": 5789000,
       "prices": {
-        "efectivo": 5210100,
-        "transferencia": 4689090,
-        "tarjeta": 5210100
+        "efectivo": 5789000,
+        "transferencia": 5210100,
+        "tarjeta": 5789000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/foto-30-10-24-12-56-50-1ff96778150e952eaf17303775477763-640-0.webp",
@@ -10207,16 +10502,22 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-circular/",
       "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+      "firstSeenAt": "2026-07-11T11:44:20.169Z",
+      "priceChange": {
+        "previous": 5210100,
+        "current": 5789000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
     },
     {
       "store": "Sol Palou Deco",
       "name": "Sillon Trento",
-      "price": 4004100,
+      "price": 4449000,
       "prices": {
-        "efectivo": 4004100,
-        "transferencia": 3603690,
-        "tarjeta": 4004100
+        "efectivo": 4449000,
+        "transferencia": 4004100,
+        "tarjeta": 4449000
       },
       "currency": "ARS",
       "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/chatgpt-image-10-jun-2026-11_46_06-3e2c5b8acb3a79c53117811027805318-640-0.webp",
@@ -10224,7 +10525,30 @@
       "variantLabel": null,
       "url": "https://www.solpaloudeco.com.ar/productos/sillon-trento-88t8w/",
       "category": "sillones",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+      "firstSeenAt": "2026-07-11T11:44:20.169Z",
+      "priceChange": {
+        "previous": 4004100,
+        "current": 4449000,
+        "changedAt": "2026-12-15T06:01:21.064Z",
+        "variantLabel": null
+      }
+    },
+    {
+      "store": "Sol Palou Deco",
+      "name": "Sillon Toscana - Modulo esquinero",
+      "price": 1179000,
+      "prices": {
+        "efectivo": 1179000,
+        "transferencia": 1061100,
+        "tarjeta": 1179000
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/886/490/products/imagen-de-whatsapp-2025-08-27-a-las-15-32-27_f5714fb7-77cd7fe4c09cfbdbe017563237463920-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.solpaloudeco.com.ar/productos/sillon-prato-modulo-esquinero/",
+      "category": "sillones",
+      "firstSeenAt": "2026-12-15T06:01:21.064Z"
     },
     {
       "store": "Raíz Negra",
@@ -10517,23 +10841,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Mesa de Comedor Redonda Simil Calacatta 100cm",
-      "price": 218992.7,
-      "prices": {
-        "efectivo": 175194,
-        "transferencia": 208043,
-        "tarjeta": 218993
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001529122-941e15fdbe6dffb79d17926971200718-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-comedor-redonda-simil-calacatta-100cm-16atn/",
-      "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-10-23T14:04:34.059Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Mesa de Comedor Haya",
       "price": 399990,
       "prices": {
@@ -10735,6 +11042,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-maycol1/",
       "category": "mesas-de-comedor",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Mesa de Comedor Redonda Simil Calacatta 100cm",
+      "price": 218992.7,
+      "prices": {
+        "efectivo": 175194,
+        "transferencia": 208043,
+        "tarjeta": 218993
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001529122-941e15fdbe6dffb79d17926971200718-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-comedor-redonda-simil-calacatta-100cm-16atn/",
+      "category": "mesas-de-comedor",
+      "firstSeenAt": "2026-10-23T14:04:34.059Z"
     },
     {
       "store": "Magnolias Deco",

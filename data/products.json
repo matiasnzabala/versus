@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T04:03:40.956Z",
+  "updatedAt": "2026-12-16T19:16:56.141Z",
   "categories": [
     {
       "id": "mesas-de-luz",
@@ -386,6 +386,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Mesa de luz gigi",
+      "price": 171990,
+      "prices": {
+        "efectivo": 137592,
+        "transferencia": 163391,
+        "tarjeta": 171990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-14-feb-2026-03_56_50-p-m-b7924d067c48610b0717710955848970-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-luz-gigi/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Combo mesas de luz flotantes",
       "price": 55990,
       "prices": {
@@ -551,23 +568,6 @@
       "inStock": false,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-luz-alex/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Mesa de luz gigi",
-      "price": 171990,
-      "prices": {
-        "efectivo": 137592,
-        "transferencia": 163391,
-        "tarjeta": 171990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-14-feb-2026-03_56_50-p-m-b7924d067c48610b0717710955848970-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-luz-gigi/",
       "category": "mesas-de-luz",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -1717,23 +1717,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "MESA DE LUZ BARI",
-      "price": 114990,
-      "prices": {
-        "efectivo": 91992,
-        "transferencia": 103491,
-        "tarjeta": 114990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-44-c269716bbb02f3cd7017870689133169-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-bari/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-12-03T10:56:13.611Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "MESA DE LUZ CATANIA",
       "price": 159990,
       "prices": {
@@ -1972,23 +1955,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "Mueble Organizador Escobero / Despensero 180cm",
-      "price": 379990,
-      "prices": {
-        "efectivo": 303992,
-        "transferencia": 341991,
-        "tarjeta": 379990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/fc8cab54-6d65-446c-b8c4-5b9a0b39ca41-52dc6d5c3c329e3fa217806695134758-640-0-8ab3c96bc8fac28d5417870726396198-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mueble-organizador-escobero-180cm/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-10-12T18:31:17.142Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "PERCHERO AMALIA 40X15CM",
       "price": 24990,
       "prices": {
@@ -2141,6 +2107,40 @@
       "firstSeenAt": "2026-12-16T04:03:40.956Z"
     },
     {
+      "store": "Buen Puerto",
+      "name": "PERCHERO JOSEFINA 25X15CM",
+      "price": 19990,
+      "prices": {
+        "efectivo": 15992,
+        "transferencia": 17991,
+        "tarjeta": 19990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-11t121402-287-ecb3eb51443e018dcf17864612717621-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-josefina-25x15cm/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-16T19:16:56.141Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO SASSARI",
+      "price": 129990,
+      "prices": {
+        "efectivo": 103992,
+        "transferencia": 116991,
+        "tarjeta": 129990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-19t135646-453-2a37f8fd8c0c81b22817871586183917-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-sassari/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-16T19:16:56.141Z"
+    },
+    {
       "store": "Raíz Negra",
       "name": "Mesa de Luz Siena",
       "price": 495000,
@@ -2224,6 +2224,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajillero-numa-1i8zt/",
       "category": "comodas",
       "firstSeenAt": "2026-09-03T13:14:03.562Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack Vajilero Hera",
+      "price": 464990,
+      "prices": {
+        "efectivo": 371992,
+        "transferencia": 441741,
+        "tarjeta": 464990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001401362-343c726d08e8c5771917853678659760-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajilero-hera-1maks/",
+      "category": "comodas",
+      "firstSeenAt": "2026-07-16T15:23:15.800Z"
     },
     {
       "store": "Magnolias Deco",
@@ -2377,23 +2394,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/aparador-margot-on2jr/",
       "category": "comodas",
       "firstSeenAt": "2026-11-05T17:04:41.947Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack Vajilero Hera",
-      "price": 464990,
-      "prices": {
-        "efectivo": 371992,
-        "transferencia": 441741,
-        "tarjeta": 464990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001401362-343c726d08e8c5771917853678659760-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajilero-hera-1maks/",
-      "category": "comodas",
-      "firstSeenAt": "2026-07-16T15:23:15.800Z"
     },
     {
       "store": "Magnolias Deco",
@@ -3807,6 +3807,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Repisa J",
+      "price": 30990,
+      "prices": {
+        "efectivo": 24792,
+        "transferencia": 29441,
+        "tarjeta": 30990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001174411-b5a7b49addbaf60ca417701721977924-640-0.webp",
+      "inStock": true,
+      "variantLabel": "90x10x8",
+      "url": "https://www.magnoliasdeco.com.ar/productos/repisa-j/",
+      "category": "percheros",
+      "firstSeenAt": "2026-09-22T12:16:43.510Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Perchero con Estante",
       "price": 29990,
       "prices": {
@@ -4433,23 +4450,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/perchero-praga-organico/",
       "category": "percheros",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Repisa J",
-      "price": 30990,
-      "prices": {
-        "efectivo": 24792,
-        "transferencia": 29441,
-        "tarjeta": 30990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001174411-b5a7b49addbaf60ca417701721977924-640-0.webp",
-      "inStock": false,
-      "variantLabel": "90x10x8",
-      "url": "https://www.magnoliasdeco.com.ar/productos/repisa-j/",
-      "category": "percheros",
-      "firstSeenAt": "2026-09-22T12:16:43.510Z"
     },
     {
       "store": "Magnolias Deco",
@@ -5097,23 +5097,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "MESA DE LUZ BARI",
-      "price": 114990,
-      "prices": {
-        "efectivo": 91992,
-        "transferencia": 103491,
-        "tarjeta": 114990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-44-c269716bbb02f3cd7017870689133169-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-bari/",
-      "category": "percheros",
-      "firstSeenAt": "2026-12-03T10:56:13.611Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "MESA DE LUZ CATANIA",
       "price": 159990,
       "prices": {
@@ -5352,23 +5335,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "Mueble Organizador Escobero / Despensero 180cm",
-      "price": 379990,
-      "prices": {
-        "efectivo": 303992,
-        "transferencia": 341991,
-        "tarjeta": 379990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/fc8cab54-6d65-446c-b8c4-5b9a0b39ca41-52dc6d5c3c329e3fa217806695134758-640-0-8ab3c96bc8fac28d5417870726396198-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mueble-organizador-escobero-180cm/",
-      "category": "percheros",
-      "firstSeenAt": "2026-10-12T18:31:17.142Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "PERCHERO AMALIA 40X15CM",
       "price": 24990,
       "prices": {
@@ -5519,6 +5485,40 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-jazmin-40x22cm/",
       "category": "percheros",
       "firstSeenAt": "2026-12-16T04:03:40.956Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO JOSEFINA 25X15CM",
+      "price": 19990,
+      "prices": {
+        "efectivo": 15992,
+        "transferencia": 17991,
+        "tarjeta": 19990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-11t121402-287-ecb3eb51443e018dcf17864612717621-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-josefina-25x15cm/",
+      "category": "percheros",
+      "firstSeenAt": "2026-12-16T19:16:56.141Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO SASSARI",
+      "price": 129990,
+      "prices": {
+        "efectivo": 103992,
+        "transferencia": 116991,
+        "tarjeta": 129990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-19t135646-453-2a37f8fd8c0c81b22817871586183917-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-sassari/",
+      "category": "percheros",
+      "firstSeenAt": "2026-12-16T19:16:56.141Z"
     },
     {
       "store": "Magnolias Deco",
@@ -5709,6 +5709,40 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Vajillero Portal 80cm",
+      "price": 333990,
+      "prices": {
+        "efectivo": 267192,
+        "transferencia": 317291,
+        "tarjeta": 333990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-13-ago-2026-04_10_19-p-m-ac7955bb5a89aed9c917866482440264-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/vajillero-portal-100cm-1xrba/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-08-14T09:57:45.561Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack Hera Puertas De Vidrio",
+      "price": 474990,
+      "prices": {
+        "efectivo": 379992,
+        "transferencia": 451241,
+        "tarjeta": 474990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-15-jul-2026-03_45_41-p-m-40036913b68599038e17841412755520-1024-1024-40169b21f9e906eb5d17860667807816-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-hera-puertas-de-vidrio-an3v1/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-08-07T10:00:27.551Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Estanteria/ Rack Multifuncional - Verde Musgo",
       "price": 529990,
       "prices": {
@@ -5757,6 +5791,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/estanteria-rack-multifuncional-negro-sxss4/",
       "category": "rack-tv",
       "firstSeenAt": "2026-07-29T11:25:39.676Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack Vajilero Hera",
+      "price": 464990,
+      "prices": {
+        "efectivo": 371992,
+        "transferencia": 441741,
+        "tarjeta": 464990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001401362-343c726d08e8c5771917853678659760-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajilero-hera-1maks/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-07-16T15:23:15.800Z"
     },
     {
       "store": "Magnolias Deco",
@@ -6080,57 +6131,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/rack-futura-tnmyp/",
       "category": "rack-tv",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Vajillero Portal 80cm",
-      "price": 333990,
-      "prices": {
-        "efectivo": 267192,
-        "transferencia": 317291,
-        "tarjeta": 333990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-13-ago-2026-04_10_19-p-m-ac7955bb5a89aed9c917866482440264-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/vajillero-portal-100cm-1xrba/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-08-14T09:57:45.561Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack Hera Puertas De Vidrio",
-      "price": 474990,
-      "prices": {
-        "efectivo": 379992,
-        "transferencia": 451241,
-        "tarjeta": 474990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-15-jul-2026-03_45_41-p-m-40036913b68599038e17841412755520-1024-1024-40169b21f9e906eb5d17860667807816-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-hera-puertas-de-vidrio-an3v1/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-08-07T10:00:27.551Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack Vajilero Hera",
-      "price": 464990,
-      "prices": {
-        "efectivo": 371992,
-        "transferencia": 441741,
-        "tarjeta": 464990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001401362-343c726d08e8c5771917853678659760-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajilero-hera-1maks/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-07-16T15:23:15.800Z"
     },
     {
       "store": "Magnolias Deco",
@@ -7044,23 +7044,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "MESA DE LUZ BARI",
-      "price": 114990,
-      "prices": {
-        "efectivo": 91992,
-        "transferencia": 103491,
-        "tarjeta": 114990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-44-c269716bbb02f3cd7017870689133169-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-bari/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-12-03T10:56:13.611Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "MESA DE LUZ CATANIA",
       "price": 159990,
       "prices": {
@@ -7299,23 +7282,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "Mueble Organizador Escobero / Despensero 180cm",
-      "price": 379990,
-      "prices": {
-        "efectivo": 303992,
-        "transferencia": 341991,
-        "tarjeta": 379990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/fc8cab54-6d65-446c-b8c4-5b9a0b39ca41-52dc6d5c3c329e3fa217806695134758-640-0-8ab3c96bc8fac28d5417870726396198-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mueble-organizador-escobero-180cm/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-10-12T18:31:17.142Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "PERCHERO AMALIA 40X15CM",
       "price": 24990,
       "prices": {
@@ -7466,6 +7432,40 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-jazmin-40x22cm/",
       "category": "rack-tv",
       "firstSeenAt": "2026-12-16T04:03:40.956Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO JOSEFINA 25X15CM",
+      "price": 19990,
+      "prices": {
+        "efectivo": 15992,
+        "transferencia": 17991,
+        "tarjeta": 19990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-11t121402-287-ecb3eb51443e018dcf17864612717621-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-josefina-25x15cm/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-12-16T19:16:56.141Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO SASSARI",
+      "price": 129990,
+      "prices": {
+        "efectivo": 103992,
+        "transferencia": 116991,
+        "tarjeta": 129990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-19t135646-453-2a37f8fd8c0c81b22817871586183917-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-sassari/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-12-16T19:16:56.141Z"
     },
     {
       "store": "Raíz Negra",
@@ -7704,6 +7704,23 @@
       "url": "https://www.raiznegra.com/products/stock-newport",
       "category": "rack-tv",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Recibidor Vigo",
+      "price": 189990,
+      "prices": {
+        "efectivo": 151992,
+        "transferencia": 180491,
+        "tarjeta": 189990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/consola-nardica-con-foto-costera-1-a96c8fc4893a3011d517953590576122-640-0.webp",
+      "inStock": true,
+      "variantLabel": "100",
+      "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-vigo-1esr8/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-11-22T16:51:50.682Z"
     },
     {
       "store": "Magnolias Deco",
@@ -7993,23 +8010,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-c-perchero-aconcagua/",
       "category": "recibidores-consolas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Recibidor Vigo",
-      "price": 189990,
-      "prices": {
-        "efectivo": 151992,
-        "transferencia": 180491,
-        "tarjeta": 189990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/consola-nardica-con-foto-costera-1-a96c8fc4893a3011d517953590576122-640-0.webp",
-      "inStock": false,
-      "variantLabel": "100",
-      "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-vigo-1esr8/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-11-22T16:51:50.682Z"
     },
     {
       "store": "Magnolias Deco",
@@ -8936,23 +8936,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "MESA DE LUZ BARI",
-      "price": 114990,
-      "prices": {
-        "efectivo": 91992,
-        "transferencia": 103491,
-        "tarjeta": 114990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-44-c269716bbb02f3cd7017870689133169-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mesa-de-luz-bari/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-12-03T10:56:13.611Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "MESA DE LUZ CATANIA",
       "price": 159990,
       "prices": {
@@ -9191,23 +9174,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "Mueble Organizador Escobero / Despensero 180cm",
-      "price": 379990,
-      "prices": {
-        "efectivo": 303992,
-        "transferencia": 341991,
-        "tarjeta": 379990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/fc8cab54-6d65-446c-b8c4-5b9a0b39ca41-52dc6d5c3c329e3fa217806695134758-640-0-8ab3c96bc8fac28d5417870726396198-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/mueble-organizador-escobero-180cm/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-10-12T18:31:17.142Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "PERCHERO AMALIA 40X15CM",
       "price": 24990,
       "prices": {
@@ -9360,6 +9326,40 @@
       "firstSeenAt": "2026-12-16T04:03:40.956Z"
     },
     {
+      "store": "Buen Puerto",
+      "name": "PERCHERO JOSEFINA 25X15CM",
+      "price": 19990,
+      "prices": {
+        "efectivo": 15992,
+        "transferencia": 17991,
+        "tarjeta": 19990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-11t121402-287-ecb3eb51443e018dcf17864612717621-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-josefina-25x15cm/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-12-16T19:16:56.141Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO SASSARI",
+      "price": 129990,
+      "prices": {
+        "efectivo": 103992,
+        "transferencia": 116991,
+        "tarjeta": 129990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-19t135646-453-2a37f8fd8c0c81b22817871586183917-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-sassari/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-12-16T19:16:56.141Z"
+    },
+    {
       "store": "Raíz Negra",
       "name": "Aparador Julia",
       "price": 704285,
@@ -9475,23 +9475,6 @@
       "inStock": true,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/silla-ibiza-tapizada-verde-seco-dz1h1/",
-      "category": "sillones",
-      "firstSeenAt": "2026-10-07T16:03:30.730Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Silla Bali Tapizada Verde Seco",
-      "price": 239990,
-      "prices": {
-        "efectivo": 191992,
-        "transferencia": 227991,
-        "tarjeta": 239990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/sillon-de-madera-y-tapizado-verde-salvia-3cd9cc8e80e773bd6d17913034803728-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/silla-bali-tapizada-verde-seco-1o5lf/",
       "category": "sillones",
       "firstSeenAt": "2026-10-07T16:03:30.730Z"
     },
@@ -9834,6 +9817,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/silla-joy/",
       "category": "sillones",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Silla Bali Tapizada Verde Seco",
+      "price": 239990,
+      "prices": {
+        "efectivo": 191992,
+        "transferencia": 227991,
+        "tarjeta": 239990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/sillon-de-madera-y-tapizado-verde-salvia-3cd9cc8e80e773bd6d17913034803728-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/silla-bali-tapizada-verde-seco-1o5lf/",
+      "category": "sillones",
+      "firstSeenAt": "2026-10-07T16:03:30.730Z"
     },
     {
       "store": "Magnolias Deco",
@@ -11330,6 +11330,40 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Biblioteca Aconcagua mini",
+      "price": 166990,
+      "prices": {
+        "efectivo": 133592,
+        "transferencia": 158641,
+        "tarjeta": 166990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20221025_1314161-3a582598ed516d3c5f16667146245330-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-aconcagua-mini/",
+      "category": "bibliotecas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Estanteria irma",
+      "price": 414990,
+      "prices": {
+        "efectivo": 331992,
+        "transferencia": 394241,
+        "tarjeta": 414990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20250412_110814-285509a637ee6367b917444823012197-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/estanteria-irma/",
+      "category": "bibliotecas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Escalera Bahiana",
       "price": 100990,
       "prices": {
@@ -11615,13 +11649,7 @@
       "variantLabel": "Negro",
       "url": "https://www.magnoliasdeco.com.ar/productos/estanteria-metalica-c-manija-bambu-123x29x41-db94p/",
       "category": "bibliotecas",
-      "firstSeenAt": "2026-08-13T10:02:00.940Z",
-      "priceChange": {
-        "previous": 219990,
-        "current": 179990,
-        "changedAt": "2026-12-16T04:03:40.956Z",
-        "variantLabel": "Negro"
-      }
+      "firstSeenAt": "2026-08-13T10:02:00.940Z"
     },
     {
       "store": "Magnolias Deco",
@@ -11744,23 +11772,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Biblioteca Aconcagua mini",
-      "price": 166990,
-      "prices": {
-        "efectivo": 133592,
-        "transferencia": 158641,
-        "tarjeta": 166990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20221025_1314161-3a582598ed516d3c5f16667146245330-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/biblioteca-aconcagua-mini/",
-      "category": "bibliotecas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Recibidor Tokio",
       "price": 136990,
       "prices": {
@@ -11773,23 +11784,6 @@
       "inStock": false,
       "variantLabel": "60 cm ancho",
       "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-tokio/",
-      "category": "bibliotecas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Estanteria irma",
-      "price": 414990,
-      "prices": {
-        "efectivo": 331992,
-        "transferencia": 394241,
-        "tarjeta": 414990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20250412_110814-285509a637ee6367b917444823012197-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/estanteria-irma/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },

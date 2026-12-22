@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T18:34:29.460Z",
+  "updatedAt": "2026-12-22T16:29:47.979Z",
   "categories": [
     {
       "id": "mesas-de-luz",
@@ -1462,23 +1462,6 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "COMODA 6 CAJONES 140CM",
-      "price": 449990,
-      "prices": {
-        "efectivo": 359992,
-        "transferencia": 404991,
-        "tarjeta": 449990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-25-ca1abed3667ce4482917870682114549-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/comoda-6-cajones-140cm/",
-      "category": "mesas-de-luz",
-      "firstSeenAt": "2026-12-21T18:34:29.460Z"
-    },
-    {
-      "store": "Buen Puerto",
       "name": "COMODA FIBRAS NATURALES 160 CM",
       "price": 539990,
       "prices": {
@@ -2139,6 +2122,23 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-jazmin-40x22cm/",
       "category": "mesas-de-luz",
       "firstSeenAt": "2026-12-21T18:34:29.460Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO JOSEFINA 25X15CM",
+      "price": 19990,
+      "prices": {
+        "efectivo": 15992,
+        "transferencia": 17991,
+        "tarjeta": 19990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-11t121402-287-ecb3eb51443e018dcf17864612717621-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-josefina-25x15cm/",
+      "category": "mesas-de-luz",
+      "firstSeenAt": "2026-12-22T16:29:47.979Z"
     },
     {
       "store": "Raíz Negra",
@@ -4690,38 +4690,6 @@
       "firstSeenAt": "2026-11-19T17:57:09.976Z"
     },
     {
-      "store": "Chula Muebles",
-      "name": "Perchero de apoyo",
-      "price": 62375,
-      "prices": {
-        "efectivo": 49900,
-        "transferencia": 62375
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-26-125353-c467731f62aac7a78c17641724425263-640-0.webp",
-      "inStock": true,
-      "variantLabel": "1 punta",
-      "url": "https://chulamuebles.com/productos/perchero-de-apoyo/",
-      "category": "percheros",
-      "firstSeenAt": "2026-12-05T17:42:17.002Z"
-    },
-    {
-      "store": "Chula Muebles",
-      "name": "Recibidor Perchero y zapatero",
-      "price": 261250,
-      "prices": {
-        "efectivo": 209000,
-        "transferencia": 261250
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-28-153846-73397226325e36392317643551374966-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://chulamuebles.com/productos/recibidor-perchero-y-zapatero/",
-      "category": "percheros",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
       "store": "Buen Puerto",
       "name": "BANCO DE ALAMO 70X25X45CM",
       "price": 120990,
@@ -4856,23 +4824,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-verona/",
       "category": "percheros",
       "firstSeenAt": "2026-12-08T21:07:04.632Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "COMODA 6 CAJONES 140CM",
-      "price": 449990,
-      "prices": {
-        "efectivo": 359992,
-        "transferencia": 404991,
-        "tarjeta": 449990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-25-ca1abed3667ce4482917870682114549-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/comoda-6-cajones-140cm/",
-      "category": "percheros",
-      "firstSeenAt": "2026-12-21T18:34:29.460Z"
     },
     {
       "store": "Buen Puerto",
@@ -5536,6 +5487,23 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-jazmin-40x22cm/",
       "category": "percheros",
       "firstSeenAt": "2026-12-21T18:34:29.460Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO JOSEFINA 25X15CM",
+      "price": 19990,
+      "prices": {
+        "efectivo": 15992,
+        "transferencia": 17991,
+        "tarjeta": 19990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-11t121402-287-ecb3eb51443e018dcf17864612717621-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-josefina-25x15cm/",
+      "category": "percheros",
+      "firstSeenAt": "2026-12-22T16:29:47.979Z"
     },
     {
       "store": "Magnolias Deco",
@@ -6628,7 +6596,7 @@
       },
       "currency": "ARS",
       "image": "https://d22fxaf9t8d39k.cloudfront.net/6662cc1814bc78d611b4f4bbed2f08c40a578796dde4f154f1017299827df1e274891.jpg",
-      "inStock": true,
+      "inStock": false,
       "variantLabel": null,
       "url": "https://manadaalmacen.empretienda.com.ar/rack-tv/rack-verbena",
       "category": "rack-tv",
@@ -6803,23 +6771,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-verona/",
       "category": "rack-tv",
       "firstSeenAt": "2026-12-08T21:07:04.632Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "COMODA 6 CAJONES 140CM",
-      "price": 449990,
-      "prices": {
-        "efectivo": 359992,
-        "transferencia": 404991,
-        "tarjeta": 449990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-25-ca1abed3667ce4482917870682114549-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/comoda-6-cajones-140cm/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-12-21T18:34:29.460Z"
     },
     {
       "store": "Buen Puerto",
@@ -7483,6 +7434,23 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-jazmin-40x22cm/",
       "category": "rack-tv",
       "firstSeenAt": "2026-12-21T18:34:29.460Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO JOSEFINA 25X15CM",
+      "price": 19990,
+      "prices": {
+        "efectivo": 15992,
+        "transferencia": 17991,
+        "tarjeta": 19990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-11t121402-287-ecb3eb51443e018dcf17864612717621-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-josefina-25x15cm/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-12-22T16:29:47.979Z"
     },
     {
       "store": "Raíz Negra",
@@ -8307,6 +8275,23 @@
     },
     {
       "store": "Manada Almacén",
+      "name": "Rack Buenos Aires",
+      "price": 399990,
+      "prices": {
+        "efectivo": 399990,
+        "transferencia": 459988,
+        "tarjeta": 459988
+      },
+      "currency": "ARS",
+      "image": "https://d22fxaf9t8d39k.cloudfront.net/40c10a6b457c29d8434c0b5182a1f10982d0204bf4d37c32ce22a00a9a46621c74891.png",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://manadaalmacen.empretienda.com.ar/consolas/rack-buenos-aires",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-12-22T16:29:47.979Z"
+    },
+    {
+      "store": "Manada Almacén",
       "name": "Rack Bimba",
       "price": 259990,
       "prices": {
@@ -8520,7 +8505,7 @@
       },
       "currency": "ARS",
       "image": "https://d22fxaf9t8d39k.cloudfront.net/6662cc1814bc78d611b4f4bbed2f08c40a578796dde4f154f1017299827df1e274891.jpg",
-      "inStock": true,
+      "inStock": false,
       "variantLabel": null,
       "url": "https://manadaalmacen.empretienda.com.ar/consolas/rack-verbena",
       "category": "recibidores-consolas",
@@ -8695,23 +8680,6 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/biblioteca-verona/",
       "category": "recibidores-consolas",
       "firstSeenAt": "2026-12-08T21:07:04.632Z"
-    },
-    {
-      "store": "Buen Puerto",
-      "name": "COMODA 6 CAJONES 140CM",
-      "price": 449990,
-      "prices": {
-        "efectivo": 359992,
-        "transferencia": 404991,
-        "tarjeta": 449990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-25-ca1abed3667ce4482917870682114549-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/comoda-6-cajones-140cm/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-12-21T18:34:29.460Z"
     },
     {
       "store": "Buen Puerto",
@@ -9375,6 +9343,23 @@
       "url": "https://www.buenpuertodesign.com.ar/productos/perchero-jazmin-40x22cm/",
       "category": "recibidores-consolas",
       "firstSeenAt": "2026-12-21T18:34:29.460Z"
+    },
+    {
+      "store": "Buen Puerto",
+      "name": "PERCHERO JOSEFINA 25X15CM",
+      "price": 19990,
+      "prices": {
+        "efectivo": 15992,
+        "transferencia": 17991,
+        "tarjeta": 19990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/diseno-sin-titulo-2026-08-11t121402-287-ecb3eb51443e018dcf17864612717621-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.buenpuertodesign.com.ar/productos/perchero-josefina-25x15cm/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-12-22T16:29:47.979Z"
     },
     {
       "store": "Raíz Negra",
@@ -10896,23 +10881,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Mesa maycol",
-      "price": 494990,
-      "prices": {
-        "efectivo": 395992,
-        "transferencia": 470241,
-        "tarjeta": 494990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1000877347-791ad6a505d2dc003717481950056654-640-0-31425338b67e18e77417510264668734-640-0.webp",
-      "inStock": true,
-      "variantLabel": "Mesa maycol chica 140x80x80",
-      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-maycol1/",
-      "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Mesa de Comedor Redonda Simil Calacatta 80cm",
       "price": 139993,
       "prices": {
@@ -10997,132 +10965,21 @@
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
-      "store": "Chula Muebles",
-      "name": "Mesa de comedor pata trapezoidal",
-      "price": 622500,
+      "store": "Magnolias Deco",
+      "name": "Mesa maycol",
+      "price": 494990,
       "prices": {
-        "efectivo": 498000,
-        "transferencia": 622500
+        "efectivo": 395992,
+        "transferencia": 470241,
+        "tarjeta": 494990
       },
       "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-11-28-152739-989d413beefbf98a2317643545424607-640-0.webp",
-      "inStock": true,
-      "variantLabel": "1.4 mts.",
-      "url": "https://chulamuebles.com/productos/mesa-de-comedor-trapezoidal/",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1000877347-791ad6a505d2dc003717481950056654-640-0-31425338b67e18e77417510264668734-640-0.webp",
+      "inStock": false,
+      "variantLabel": "Mesa maycol chica 140x80x80",
+      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-maycol1/",
       "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-12-18T15:35:01.289Z"
-    },
-    {
-      "store": "Chula Muebles",
-      "name": "Mesa de comedor pata V",
-      "price": 622500,
-      "prices": {
-        "efectivo": 498000,
-        "transferencia": 622500
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-02-144141-3b40a914fc423f98d517646972925544-640-0.webp",
-      "inStock": true,
-      "variantLabel": "1,40 M",
-      "url": "https://chulamuebles.com/productos/mesa-de-comedor-pata-v/",
-      "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-12-18T15:35:01.289Z"
-    },
-    {
-      "store": "Chula Muebles",
-      "name": "Mesa de comedor redonda",
-      "price": 611250,
-      "prices": {
-        "efectivo": 489000,
-        "transferencia": 611250
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-02-142353-43d977bcb04dc5f74a17646962318880-640-0.webp",
-      "inStock": true,
-      "variantLabel": "1",
-      "url": "https://chulamuebles.com/productos/mesa-de-comedor-redonda/",
-      "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-12-18T15:35:01.289Z"
-    },
-    {
-      "store": "Chula Muebles",
-      "name": "Mesa de Comedor Oval",
-      "price": 511250,
-      "prices": {
-        "efectivo": 409000,
-        "transferencia": 511250
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/whatsapp-image-2026-06-25-at-1-41-22-pm-527c191d5439625a6117825014316267-640-0.webp",
-      "inStock": true,
-      "variantLabel": "1,40 x 0,80",
-      "url": "https://chulamuebles.com/productos/mesa-de-comedor-oval-1hmpd/",
-      "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-12-18T15:35:01.289Z"
-    },
-    {
-      "store": "Chula Muebles",
-      "name": "Mesa de comedor Paraíso",
-      "price": 586250,
-      "prices": {
-        "efectivo": 469000,
-        "transferencia": 586250
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-02-151417-68ab52b71601549c5517646992465440-640-0.webp",
-      "inStock": true,
-      "variantLabel": "1,40x0,80",
-      "url": "https://chulamuebles.com/productos/mesa-de-comedor-paraiso/",
-      "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-12-18T15:35:01.289Z"
-    },
-    {
-      "store": "Chula Muebles",
-      "name": "Mesa de comedor pata ancha",
-      "price": 411250,
-      "prices": {
-        "efectivo": 329000,
-        "transferencia": 411250
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-05-123820-4c33cdf49d71e1b3f417649491041550-640-0.webp",
-      "inStock": true,
-      "variantLabel": "1",
-      "url": "https://chulamuebles.com/productos/mesa-de-comedor-pata-ancha/",
-      "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-12-18T15:35:01.289Z"
-    },
-    {
-      "store": "Chula Muebles",
-      "name": "Mesa de comedor paraíso pata hierro",
-      "price": 561250,
-      "prices": {
-        "efectivo": 449000,
-        "transferencia": 561250
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-23-133157-ce707a310b40b1775017665075295711-640-0.webp",
-      "inStock": true,
-      "variantLabel": "1,40 m",
-      "url": "https://chulamuebles.com/productos/mesa-de-comedor-paraiso-pata-hierro-q2ser/",
-      "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-12-18T15:35:01.289Z"
-    },
-    {
-      "store": "Chula Muebles",
-      "name": "Mesa de Comedor Varillada",
-      "price": 711250,
-      "prices": {
-        "efectivo": 569000,
-        "transferencia": 711250
-      },
-      "currency": "ARS",
-      "image": "https://dcdn-us.mitiendanube.com/stores/621/867/products/captura-de-pantalla-2025-12-05-153512-519bed81c4220a8b3317649597206456-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://chulamuebles.com/productos/mesa-comedor-varillada/",
-      "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-12-18T15:35:01.289Z"
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Buen Puerto",
@@ -11276,23 +11133,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/carrito-organizador-metalico-enrejado-54x37x86-1ba98/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-11-20T17:32:21.878Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Carrito Organizador 5 estantes 15x40x107",
-      "price": 119990,
-      "prices": {
-        "efectivo": 95992,
-        "transferencia": 113991,
-        "tarjeta": 119990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001553439-04802f0a8d14d38aee17941445074963-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/carrito-organizador-5-estantes-15x40x107-110fp/",
-      "category": "bibliotecas",
-      "firstSeenAt": "2026-11-07T15:22:46.701Z"
     },
     {
       "store": "Magnolias Deco",
@@ -11789,6 +11629,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Carrito Organizador 5 estantes 15x40x107",
+      "price": 119990,
+      "prices": {
+        "efectivo": 95992,
+        "transferencia": 113991,
+        "tarjeta": 119990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001553439-04802f0a8d14d38aee17941445074963-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/carrito-organizador-5-estantes-15x40x107-110fp/",
+      "category": "bibliotecas",
+      "firstSeenAt": "2026-11-07T15:22:46.701Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Estanteria irma",
       "price": 414990,
       "prices": {
@@ -12155,23 +12012,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Zapatero Banco Asha",
-      "price": 121990,
-      "prices": {
-        "efectivo": 97592,
-        "transferencia": 115891,
-        "tarjeta": 121990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001340100-f7baa66e7e891f62db17818279241141-640-0.webp",
-      "inStock": true,
-      "variantLabel": "Zapatero Asha 60cm",
-      "url": "https://www.magnoliasdeco.com.ar/productos/zapatero-banco-asha-1gpb6/",
-      "category": "zapateros",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Zapatero triple",
       "price": 80990,
       "prices": {
@@ -12303,6 +12143,23 @@
       "inStock": false,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/zapatero-milos-ncgtl/",
+      "category": "zapateros",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Zapatero Banco Asha",
+      "price": 121990,
+      "prices": {
+        "efectivo": 97592,
+        "transferencia": 115891,
+        "tarjeta": 121990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001340100-f7baa66e7e891f62db17818279241141-640-0.webp",
+      "inStock": false,
+      "variantLabel": "Zapatero Asha 60cm",
+      "url": "https://www.magnoliasdeco.com.ar/productos/zapatero-banco-asha-1gpb6/",
       "category": "zapateros",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },

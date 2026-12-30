@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-29T16:57:00.485Z",
+  "updatedAt": "2026-12-30T19:45:17.507Z",
   "categories": [
     {
       "id": "mesas-de-luz",
@@ -927,7 +927,7 @@
       },
       "currency": "ARS",
       "image": "https://d22fxaf9t8d39k.cloudfront.net/a63bfe11d4fc4dee4dba04baae666eae2d95a7e24814f6faee34b4f55ddde92974891.jpg",
-      "inStock": true,
+      "inStock": false,
       "variantLabel": null,
       "url": "https://manadaalmacen.empretienda.com.ar/mesas-de-luz/mesa-auxiliar-cordelia",
       "category": "mesas-de-luz",
@@ -1479,20 +1479,20 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "COMODA LIBRE 160CM",
-      "price": 439990,
+      "name": "COMODA FIBRAS NATURALES 160 CM",
+      "price": 539990,
       "prices": {
-        "efectivo": 351992,
-        "transferencia": 395991,
-        "tarjeta": 439990
+        "efectivo": 431992,
+        "transferencia": 485991,
+        "tarjeta": 539990
       },
       "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-29-efffadc9d84a98036717870684345060-640-0.webp",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/gemini_generated_image_ls2f2vls2f2vls2f-260847fb2643f690cc17928516477915-640-0.webp",
       "inStock": true,
       "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/comoda-libre-160cm/",
+      "url": "https://www.buenpuertodesign.com.ar/productos/comoda-fibras-naturales-160-cm/",
       "category": "mesas-de-luz",
-      "firstSeenAt": "2026-12-24T16:05:47.565Z"
+      "firstSeenAt": "2026-12-30T19:45:17.507Z"
     },
     {
       "store": "Buen Puerto",
@@ -2227,6 +2227,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Rack Vajilero Hera",
+      "price": 464990,
+      "prices": {
+        "efectivo": 371992,
+        "transferencia": 441741,
+        "tarjeta": 464990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001401362-343c726d08e8c5771917853678659760-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajilero-hera-1maks/",
+      "category": "comodas",
+      "firstSeenAt": "2026-07-16T15:23:15.800Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "comoda 6 cajones",
       "price": 454990,
       "prices": {
@@ -2343,23 +2360,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/aparador-margot-on2jr/",
       "category": "comodas",
       "firstSeenAt": "2026-11-05T17:04:41.947Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack Vajilero Hera",
-      "price": 464990,
-      "prices": {
-        "efectivo": 371992,
-        "transferencia": 441741,
-        "tarjeta": 464990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001401362-343c726d08e8c5771917853678659760-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajilero-hera-1maks/",
-      "category": "comodas",
-      "firstSeenAt": "2026-07-16T15:23:15.800Z"
     },
     {
       "store": "Magnolias Deco",
@@ -3000,13 +3000,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/mea-baja-chapa-hueso-ev6w2/",
       "category": "mesas-ratonas",
-      "firstSeenAt": "2026-07-29T11:25:39.676Z",
-      "priceChange": {
-        "previous": 229990,
-        "current": 239990,
-        "changedAt": "2026-12-29T16:57:00.485Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-29T11:25:39.676Z"
     },
     {
       "store": "Magnolias Deco",
@@ -3057,13 +3051,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-baja-chapa-terracota-1q5q6/",
       "category": "mesas-ratonas",
-      "firstSeenAt": "2026-07-29T11:25:39.676Z",
-      "priceChange": {
-        "previous": 279990,
-        "current": 239990,
-        "changedAt": "2026-12-29T16:57:00.485Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-29T11:25:39.676Z"
     },
     {
       "store": "Magnolias Deco",
@@ -3080,13 +3068,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-baja-chapa-negro-1qe66/",
       "category": "mesas-ratonas",
-      "firstSeenAt": "2026-07-29T11:25:39.676Z",
-      "priceChange": {
-        "previous": 229990,
-        "current": 239990,
-        "changedAt": "2026-12-29T16:57:00.485Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-29T11:25:39.676Z"
     },
     {
       "store": "Magnolias Deco",
@@ -3119,23 +3101,6 @@
       "inStock": true,
       "variantLabel": "100x60x45",
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-ratona-alamo-rustica/",
-      "category": "mesas-ratonas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Mesa arrime work roble",
-      "price": 121990,
-      "prices": {
-        "efectivo": 97592,
-        "transferencia": 115891,
-        "tarjeta": 121990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/445a7392-973df9000d5792ee5417215103476128-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-arrime-work-roble/",
       "category": "mesas-ratonas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -3393,6 +3358,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-auxiliar-lucy-hierro-y-chapa-vz6vu/",
       "category": "mesas-ratonas",
       "firstSeenAt": "2026-11-25T18:57:14.046Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Mesa arrime work roble",
+      "price": 121990,
+      "prices": {
+        "efectivo": 97592,
+        "transferencia": 115891,
+        "tarjeta": 121990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/445a7392-973df9000d5792ee5417215103476128-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-arrime-work-roble/",
+      "category": "mesas-ratonas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Magnolias Deco",
@@ -4894,20 +4876,20 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "COMODA LIBRE 160CM",
-      "price": 439990,
+      "name": "COMODA FIBRAS NATURALES 160 CM",
+      "price": 539990,
       "prices": {
-        "efectivo": 351992,
-        "transferencia": 395991,
-        "tarjeta": 439990
+        "efectivo": 431992,
+        "transferencia": 485991,
+        "tarjeta": 539990
       },
       "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-29-efffadc9d84a98036717870684345060-640-0.webp",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/gemini_generated_image_ls2f2vls2f2vls2f-260847fb2643f690cc17928516477915-640-0.webp",
       "inStock": true,
       "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/comoda-libre-160cm/",
+      "url": "https://www.buenpuertodesign.com.ar/productos/comoda-fibras-naturales-160-cm/",
       "category": "percheros",
-      "firstSeenAt": "2026-12-24T16:05:47.565Z"
+      "firstSeenAt": "2026-12-30T19:45:17.507Z"
     },
     {
       "store": "Buen Puerto",
@@ -5744,6 +5726,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Rack Hera Puertas De Vidrio",
+      "price": 474990,
+      "prices": {
+        "efectivo": 379992,
+        "transferencia": 451241,
+        "tarjeta": 474990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-15-jul-2026-03_45_41-p-m-40036913b68599038e17841412755520-1024-1024-40169b21f9e906eb5d17860667807816-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-hera-puertas-de-vidrio-an3v1/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-08-07T10:00:27.551Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Estanteria/ Rack Multifuncional - Verde Musgo",
       "price": 529990,
       "prices": {
@@ -5792,6 +5791,23 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/estanteria-rack-multifuncional-negro-sxss4/",
       "category": "rack-tv",
       "firstSeenAt": "2026-07-29T11:25:39.676Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Rack Vajilero Hera",
+      "price": 464990,
+      "prices": {
+        "efectivo": 371992,
+        "transferencia": 441741,
+        "tarjeta": 464990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001401362-343c726d08e8c5771917853678659760-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajilero-hera-1maks/",
+      "category": "rack-tv",
+      "firstSeenAt": "2026-07-16T15:23:15.800Z"
     },
     {
       "store": "Magnolias Deco",
@@ -6081,40 +6097,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/vajillero-portal-100cm-1xrba/",
       "category": "rack-tv",
       "firstSeenAt": "2026-08-14T09:57:45.561Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack Hera Puertas De Vidrio",
-      "price": 474990,
-      "prices": {
-        "efectivo": 379992,
-        "transferencia": 451241,
-        "tarjeta": 474990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/chatgpt-image-15-jul-2026-03_45_41-p-m-40036913b68599038e17841412755520-1024-1024-40169b21f9e906eb5d17860667807816-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-hera-puertas-de-vidrio-an3v1/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-08-07T10:00:27.551Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Rack Vajilero Hera",
-      "price": 464990,
-      "prices": {
-        "efectivo": 371992,
-        "transferencia": 441741,
-        "tarjeta": 464990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001401362-343c726d08e8c5771917853678659760-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/rack-vajilero-hera-1maks/",
-      "category": "rack-tv",
-      "firstSeenAt": "2026-07-16T15:23:15.800Z"
     },
     {
       "store": "Magnolias Deco",
@@ -6841,20 +6823,20 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "COMODA LIBRE 160CM",
-      "price": 439990,
+      "name": "COMODA FIBRAS NATURALES 160 CM",
+      "price": 539990,
       "prices": {
-        "efectivo": 351992,
-        "transferencia": 395991,
-        "tarjeta": 439990
+        "efectivo": 431992,
+        "transferencia": 485991,
+        "tarjeta": 539990
       },
       "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-29-efffadc9d84a98036717870684345060-640-0.webp",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/gemini_generated_image_ls2f2vls2f2vls2f-260847fb2643f690cc17928516477915-640-0.webp",
       "inStock": true,
       "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/comoda-libre-160cm/",
+      "url": "https://www.buenpuertodesign.com.ar/productos/comoda-fibras-naturales-160-cm/",
       "category": "rack-tv",
-      "firstSeenAt": "2026-12-24T16:05:47.565Z"
+      "firstSeenAt": "2026-12-30T19:45:17.507Z"
     },
     {
       "store": "Buen Puerto",
@@ -7789,13 +7771,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-arrime-verde-musgo-1k3gr/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-07-29T11:25:39.676Z",
-      "priceChange": {
-        "previous": 329990,
-        "current": 299990,
-        "changedAt": "2026-12-29T16:57:00.485Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-29T11:25:39.676Z"
     },
     {
       "store": "Magnolias Deco",
@@ -7948,13 +7924,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-arrime-terracota-19i3l/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-07-29T11:25:39.676Z",
-      "priceChange": {
-        "previous": 329990,
-        "current": 299990,
-        "changedAt": "2026-12-29T16:57:00.485Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-29T11:25:39.676Z"
     },
     {
       "store": "Magnolias Deco",
@@ -7971,13 +7941,7 @@
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-arrime-negro-1vhre/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-07-29T11:25:39.676Z",
-      "priceChange": {
-        "previous": 329990,
-        "current": 299990,
-        "changedAt": "2026-12-29T16:57:00.485Z",
-        "variantLabel": null
-      }
+      "firstSeenAt": "2026-07-29T11:25:39.676Z"
     },
     {
       "store": "Magnolias Deco",
@@ -8100,6 +8064,23 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Recibidor peninsula",
+      "price": 199990,
+      "prices": {
+        "efectivo": 159992,
+        "transferencia": 189991,
+        "tarjeta": 199990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1757850474262-7a5c8e05771b4fd39b17578511974310-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-peninsula/",
+      "category": "recibidores-consolas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "RECIBIDOR/CONSOLA",
       "price": 151990,
       "prices": {
@@ -8129,23 +8110,6 @@
       "inStock": false,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-consola-amalfi/",
-      "category": "recibidores-consolas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Recibidor peninsula",
-      "price": 199990,
-      "prices": {
-        "efectivo": 159992,
-        "transferencia": 189991,
-        "tarjeta": 199990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1757850474262-7a5c8e05771b4fd39b17578511974310-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-peninsula/",
       "category": "recibidores-consolas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -8768,20 +8732,20 @@
     },
     {
       "store": "Buen Puerto",
-      "name": "COMODA LIBRE 160CM",
-      "price": 439990,
+      "name": "COMODA FIBRAS NATURALES 160 CM",
+      "price": 539990,
       "prices": {
-        "efectivo": 351992,
-        "transferencia": 395991,
-        "tarjeta": 439990
+        "efectivo": 431992,
+        "transferencia": 485991,
+        "tarjeta": 539990
       },
       "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/retiro-29-efffadc9d84a98036717870684345060-640-0.webp",
+      "image": "https://acdn-us.mitiendanube.com/stores/006/645/475/products/gemini_generated_image_ls2f2vls2f2vls2f-260847fb2643f690cc17928516477915-640-0.webp",
       "inStock": true,
       "variantLabel": null,
-      "url": "https://www.buenpuertodesign.com.ar/productos/comoda-libre-160cm/",
+      "url": "https://www.buenpuertodesign.com.ar/productos/comoda-fibras-naturales-160-cm/",
       "category": "recibidores-consolas",
-      "firstSeenAt": "2026-12-24T16:05:47.565Z"
+      "firstSeenAt": "2026-12-30T19:45:17.507Z"
     },
     {
       "store": "Buen Puerto",
@@ -10779,23 +10743,6 @@
     },
     {
       "store": "Magnolias Deco",
-      "name": "Mesa de Comedor Redonda Simil Calacatta 100cm",
-      "price": 218992.7,
-      "prices": {
-        "efectivo": 175194,
-        "transferencia": 208043,
-        "tarjeta": 218993
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001529122-941e15fdbe6dffb79d17926971200718-640-0.webp",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-comedor-redonda-simil-calacatta-100cm-16atn/",
-      "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-10-23T14:04:34.059Z"
-    },
-    {
-      "store": "Magnolias Deco",
       "name": "Mesa de Comedor Haya",
       "price": 399990,
       "prices": {
@@ -10932,6 +10879,40 @@
     },
     {
       "store": "Magnolias Deco",
+      "name": "Mesa maycol",
+      "price": 494990,
+      "prices": {
+        "efectivo": 395992,
+        "transferencia": 470241,
+        "tarjeta": 494990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1000877347-791ad6a505d2dc003717481950056654-640-0-31425338b67e18e77417510264668734-640-0.webp",
+      "inStock": true,
+      "variantLabel": "Mesa maycol chica 140x80x80",
+      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-maycol1/",
+      "category": "mesas-de-comedor",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Mesa de Comedor Redonda Simil Calacatta 100cm",
+      "price": 218992.7,
+      "prices": {
+        "efectivo": 175194,
+        "transferencia": 208043,
+        "tarjeta": 218993
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1001529122-941e15fdbe6dffb79d17926971200718-640-0.webp",
+      "inStock": false,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-comedor-redonda-simil-calacatta-100cm-16atn/",
+      "category": "mesas-de-comedor",
+      "firstSeenAt": "2026-10-23T14:04:34.059Z"
+    },
+    {
+      "store": "Magnolias Deco",
       "name": "Mesa de Comedor Redonda Simil Calacatta 80cm",
       "price": 139993,
       "prices": {
@@ -11029,23 +11010,6 @@
       "inStock": false,
       "variantLabel": null,
       "url": "https://www.magnoliasdeco.com.ar/productos/mesa-de-comedor-malibu/",
-      "category": "mesas-de-comedor",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Mesa maycol",
-      "price": 494990,
-      "prices": {
-        "efectivo": 395992,
-        "transferencia": 470241,
-        "tarjeta": 494990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/1000877347-791ad6a505d2dc003717481950056654-640-0-31425338b67e18e77417510264668734-640-0.webp",
-      "inStock": false,
-      "variantLabel": "Mesa maycol chica 140x80x80",
-      "url": "https://www.magnoliasdeco.com.ar/productos/mesa-maycol1/",
       "category": "mesas-de-comedor",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -11412,6 +11376,23 @@
       "inStock": true,
       "variantLabel": "60 cm ancho",
       "url": "https://www.magnoliasdeco.com.ar/productos/recibidor-tokio/",
+      "category": "bibliotecas",
+      "firstSeenAt": "2026-07-11T11:44:20.169Z"
+    },
+    {
+      "store": "Magnolias Deco",
+      "name": "Estanteria irma",
+      "price": 414990,
+      "prices": {
+        "efectivo": 331992,
+        "transferencia": 394241,
+        "tarjeta": 414990
+      },
+      "currency": "ARS",
+      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20250412_110814-285509a637ee6367b917444823012197-640-0.webp",
+      "inStock": true,
+      "variantLabel": null,
+      "url": "https://www.magnoliasdeco.com.ar/productos/estanteria-irma/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
@@ -11822,23 +11803,6 @@
       "url": "https://www.magnoliasdeco.com.ar/productos/carrito-organizador-5-estantes-15x40x107-110fp/",
       "category": "bibliotecas",
       "firstSeenAt": "2026-11-07T15:22:46.701Z"
-    },
-    {
-      "store": "Magnolias Deco",
-      "name": "Estanteria irma",
-      "price": 414990,
-      "prices": {
-        "efectivo": 331992,
-        "transferencia": 394241,
-        "tarjeta": 414990
-      },
-      "currency": "ARS",
-      "image": "https://acdn-us.mitiendanube.com/stores/002/238/751/products/20250412_110814-285509a637ee6367b917444823012197-640-0.webp",
-      "inStock": false,
-      "variantLabel": null,
-      "url": "https://www.magnoliasdeco.com.ar/productos/estanteria-irma/",
-      "category": "bibliotecas",
-      "firstSeenAt": "2026-07-11T11:44:20.169Z"
     },
     {
       "store": "Magnolias Deco",
@@ -12502,23 +12466,6 @@
       "url": "https://chulamuebles.com/productos/espejo-rainbow/",
       "category": "espejos",
       "firstSeenAt": "2026-07-11T11:44:20.169Z"
-    },
-    {
-      "store": "Manada Almacén",
-      "name": "Espejo Ovalado",
-      "price": 54990,
-      "prices": {
-        "efectivo": 54990,
-        "transferencia": 63238,
-        "tarjeta": 63238
-      },
-      "currency": "ARS",
-      "image": "https://d22fxaf9t8d39k.cloudfront.net/64dccbbdffa8092d35c60b9bf2992e99342fe1f8daaea76769ad5936c799b33374891.png",
-      "inStock": true,
-      "variantLabel": null,
-      "url": "https://manadaalmacen.empretienda.com.ar/espejos/espejo-ovalado",
-      "category": "espejos",
-      "firstSeenAt": "2026-12-05T17:42:17.002Z"
     },
     {
       "store": "Manada Almacén",
